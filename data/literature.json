@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generatedAt": "2026-12-19T23:56:40.506Z",
+    "generatedAt": "2026-12-21T00:32:51.218Z",
     "provider": "Crossref REST API (https://api.crossref.org)",
     "license": "Crossref 元数据按开放政策提供；摘要版权归原出版方",
     "filter": "from-pub-date:2014-01-01, type:journal-article",
@@ -142,7 +142,7 @@
       ],
       "keywords": [],
       "source": "Crossref REST API",
-      "retrievedAt": "2026-12-19",
+      "retrievedAt": "2026-12-21",
       "query": "radiative cooling personal thermal management textile",
       "order": 2,
       "rank": 1
@@ -170,7 +170,7 @@
       ],
       "keywords": [],
       "source": "Crossref REST API",
-      "retrievedAt": "2026-12-19",
+      "retrievedAt": "2026-12-21",
       "query": "cesium tungsten bronze near-infrared shielding",
       "order": 0,
       "rank": 2
@@ -202,7 +202,7 @@
       ],
       "keywords": [],
       "source": "Crossref REST API",
-      "retrievedAt": "2026-12-19",
+      "retrievedAt": "2026-12-21",
       "query": "passive daytime radiative cooling coating",
       "order": 13,
       "rank": 3
@@ -231,7 +231,7 @@
       ],
       "keywords": [],
       "source": "Crossref REST API",
-      "retrievedAt": "2026-12-19",
+      "retrievedAt": "2026-12-21",
       "query": "passive daytime radiative cooling coating",
       "order": 9,
       "rank": 4
@@ -261,7 +261,7 @@
       ],
       "keywords": [],
       "source": "Crossref REST API",
-      "retrievedAt": "2026-12-19",
+      "retrievedAt": "2026-12-21",
       "query": "passive daytime radiative cooling coating",
       "order": 11,
       "rank": 5
@@ -291,7 +291,7 @@
       ],
       "keywords": [],
       "source": "Crossref REST API",
-      "retrievedAt": "2026-12-19",
+      "retrievedAt": "2026-12-21",
       "query": "passive daytime radiative cooling coating",
       "order": 2,
       "rank": 6
@@ -320,7 +320,7 @@
       ],
       "keywords": [],
       "source": "Crossref REST API",
-      "retrievedAt": "2026-12-19",
+      "retrievedAt": "2026-12-21",
       "query": "radiative cooling personal thermal management textile",
       "order": 14,
       "rank": 7
@@ -351,7 +351,7 @@
       ],
       "keywords": [],
       "source": "Crossref REST API",
-      "retrievedAt": "2026-12-19",
+      "retrievedAt": "2026-12-21",
       "query": "colored radiative cooling coating optical design",
       "order": 14,
       "rank": 8
@@ -378,7 +378,7 @@
       ],
       "keywords": [],
       "source": "Crossref REST API",
-      "retrievedAt": "2026-12-19",
+      "retrievedAt": "2026-12-21",
       "query": "cesium tungsten bronze near-infrared shielding",
       "order": 10,
       "rank": 9
@@ -409,7 +409,7 @@
       ],
       "keywords": [],
       "source": "Crossref REST API",
-      "retrievedAt": "2026-12-19",
+      "retrievedAt": "2026-12-21",
       "query": "CsxWO3 transparent thermal insulation coating",
       "order": 3,
       "rank": 10
@@ -435,7 +435,7 @@
       ],
       "keywords": [],
       "source": "Crossref REST API",
-      "retrievedAt": "2026-12-19",
+      "retrievedAt": "2026-12-21",
       "query": "CsxWO3 transparent thermal insulation coating",
       "order": 10,
       "rank": 11
@@ -465,7 +465,7 @@
       ],
       "keywords": [],
       "source": "Crossref REST API",
-      "retrievedAt": "2026-12-19",
+      "retrievedAt": "2026-12-21",
       "query": "near-infrared shielding window film visible transmittance haze",
       "order": 5,
       "rank": 12
@@ -492,7 +492,7 @@
       ],
       "keywords": [],
       "source": "Crossref REST API",
-      "retrievedAt": "2026-12-19",
+      "retrievedAt": "2026-12-21",
       "query": "radiative cooling slurry scalable manufacturing",
       "order": 18,
       "rank": 13
@@ -522,7 +522,7 @@
       ],
       "keywords": [],
       "source": "Crossref REST API",
-      "retrievedAt": "2026-12-19",
+      "retrievedAt": "2026-12-21",
       "query": "radiative cooling ceramic hollow microsphere composite",
       "order": 14,
       "rank": 14
@@ -553,7 +553,7 @@
       ],
       "keywords": [],
       "source": "Crossref REST API",
-      "retrievedAt": "2026-12-19",
+      "retrievedAt": "2026-12-21",
       "query": "radiative cooling ceramic hollow microsphere composite",
       "order": 17,
       "rank": 15
@@ -582,7 +582,7 @@
       ],
       "keywords": [],
       "source": "Crossref REST API",
-      "retrievedAt": "2026-12-19",
+      "retrievedAt": "2026-12-21",
       "query": "silica microsphere radiative cooling paint",
       "order": 12,
       "rank": 16
@@ -610,7 +610,7 @@
       ],
       "keywords": [],
       "source": "Crossref REST API",
-      "retrievedAt": "2026-12-19",
+      "retrievedAt": "2026-12-21",
       "query": "colored radiative cooling coating optical design",
       "order": 7,
       "rank": 17
@@ -636,7 +636,7 @@
       ],
       "keywords": [],
       "source": "Crossref REST API",
-      "retrievedAt": "2026-12-19",
+      "retrievedAt": "2026-12-21",
       "query": "CsxWO3 transparent thermal insulation coating",
       "order": 16,
       "rank": 18
@@ -668,7 +668,7 @@
       ],
       "keywords": [],
       "source": "Crossref REST API",
-      "retrievedAt": "2026-12-19",
+      "retrievedAt": "2026-12-21",
       "query": "nanoparticle dispersion coating durability weathering",
       "order": 11,
       "rank": 19
@@ -696,7 +696,7 @@
       ],
       "keywords": [],
       "source": "Crossref REST API",
-      "retrievedAt": "2026-12-19",
+      "retrievedAt": "2026-12-21",
       "query": "radiative cooling barium sulfate particle solar reflectance",
       "order": 6,
       "rank": 20
@@ -723,7 +723,7 @@
       ],
       "keywords": [],
       "source": "Crossref REST API",
-      "retrievedAt": "2026-12-19",
+      "retrievedAt": "2026-12-21",
       "query": "radiative cooling slurry scalable manufacturing",
       "order": 10,
       "rank": 21
@@ -754,7 +754,7 @@
       ],
       "keywords": [],
       "source": "Crossref REST API",
-      "retrievedAt": "2026-12-19",
+      "retrievedAt": "2026-12-21",
       "query": "radiative cooling slurry scalable manufacturing",
       "order": 12,
       "rank": 22
@@ -782,7 +782,7 @@
       ],
       "keywords": [],
       "source": "Crossref REST API",
-      "retrievedAt": "2026-12-19",
+      "retrievedAt": "2026-12-21",
       "query": "subambient daytime radiative cooling emitter design",
       "order": 4,
       "rank": 23
@@ -812,7 +812,7 @@
       ],
       "keywords": [],
       "source": "Crossref REST API",
-      "retrievedAt": "2026-12-19",
+      "retrievedAt": "2026-12-21",
       "query": "subambient daytime radiative cooling emitter design",
       "order": 11,
       "rank": 24
@@ -842,7 +842,7 @@
       ],
       "keywords": [],
       "source": "Crossref REST API",
-      "retrievedAt": "2026-12-19",
+      "retrievedAt": "2026-12-21",
       "query": "radiative cooling personal thermal management textile",
       "order": 4,
       "rank": 25
@@ -872,7 +872,7 @@
       ],
       "keywords": [],
       "source": "Crossref REST API",
-      "retrievedAt": "2026-12-19",
+      "retrievedAt": "2026-12-21",
       "query": "cesium tungsten bronze near-infrared shielding",
       "order": 5,
       "rank": 26
@@ -902,7 +902,7 @@
       ],
       "keywords": [],
       "source": "Crossref REST API",
-      "retrievedAt": "2026-12-19",
+      "retrievedAt": "2026-12-21",
       "query": "cesium tungsten bronze near-infrared shielding",
       "order": 17,
       "rank": 27
@@ -932,7 +932,7 @@
       ],
       "keywords": [],
       "source": "Crossref REST API",
-      "retrievedAt": "2026-12-19",
+      "retrievedAt": "2026-12-21",
       "query": "tungsten bronze nanoparticle solar control film",
       "order": 10,
       "rank": 28
@@ -961,7 +961,7 @@
       ],
       "keywords": [],
       "source": "Crossref REST API",
-      "retrievedAt": "2026-12-19",
+      "retrievedAt": "2026-12-21",
       "query": "radiative cooling porous polymer film",
       "order": 2,
       "rank": 29
@@ -992,7 +992,7 @@
       ],
       "keywords": [],
       "source": "Crossref REST API",
-      "retrievedAt": "2026-12-19",
+      "retrievedAt": "2026-12-21",
       "query": "silica microsphere radiative cooling paint",
       "order": 4,
       "rank": 30
@@ -1022,9 +1022,9 @@
       ],
       "keywords": [],
       "source": "Crossref REST API",
-      "retrievedAt": "2026-12-19",
+      "retrievedAt": "2026-12-21",
       "query": "radiative cooling slurry scalable manufacturing",
-      "order": 8,
+      "order": 9,
       "rank": 31
     },
     {
@@ -1052,7 +1052,7 @@
       ],
       "keywords": [],
       "source": "Crossref REST API",
-      "retrievedAt": "2026-12-19",
+      "retrievedAt": "2026-12-21",
       "query": "radiative cooling building energy saving simulation",
       "order": 15,
       "rank": 32
@@ -1082,7 +1082,7 @@
       ],
       "keywords": [],
       "source": "Crossref REST API",
-      "retrievedAt": "2026-12-19",
+      "retrievedAt": "2026-12-21",
       "query": "radiative cooling personal thermal management textile",
       "order": 17,
       "rank": 33
@@ -1109,9 +1109,9 @@
       ],
       "keywords": [],
       "source": "Crossref REST API",
-      "retrievedAt": "2026-12-19",
+      "retrievedAt": "2026-12-21",
       "query": "radiative cooling personal thermal management textile",
-      "order": 20,
+      "order": 21,
       "rank": 34
     },
     {
@@ -1139,7 +1139,7 @@
       ],
       "keywords": [],
       "source": "Crossref REST API",
-      "retrievedAt": "2026-12-19",
+      "retrievedAt": "2026-12-21",
       "query": "colored radiative cooling coating optical design",
       "order": 8,
       "rank": 35
@@ -1169,9 +1169,9 @@
       ],
       "keywords": [],
       "source": "Crossref REST API",
-      "retrievedAt": "2026-12-19",
+      "retrievedAt": "2026-12-21",
       "query": "radiative cooling ceramic hollow microsphere composite",
-      "order": 12,
+      "order": 11,
       "rank": 36
     },
     {
@@ -1199,7 +1199,7 @@
       ],
       "keywords": [],
       "source": "Crossref REST API",
-      "retrievedAt": "2026-12-19",
+      "retrievedAt": "2026-12-21",
       "query": "radiative cooling ceramic hollow microsphere composite",
       "order": 21,
       "rank": 37
@@ -1230,7 +1230,7 @@
       ],
       "keywords": [],
       "source": "Crossref REST API",
-      "retrievedAt": "2026-12-19",
+      "retrievedAt": "2026-12-21",
       "query": "cesium tungsten bronze near-infrared shielding",
       "order": 4,
       "rank": 38
@@ -1261,7 +1261,7 @@
       ],
       "keywords": [],
       "source": "Crossref REST API",
-      "retrievedAt": "2026-12-19",
+      "retrievedAt": "2026-12-21",
       "query": "cesium tungsten bronze near-infrared shielding",
       "order": 11,
       "rank": 39
@@ -1290,7 +1290,7 @@
       ],
       "keywords": [],
       "source": "Crossref REST API",
-      "retrievedAt": "2026-12-19",
+      "retrievedAt": "2026-12-21",
       "query": "cesium tungsten bronze near-infrared shielding",
       "order": 20,
       "rank": 40
@@ -1319,7 +1319,7 @@
       ],
       "keywords": [],
       "source": "Crossref REST API",
-      "retrievedAt": "2026-12-19",
+      "retrievedAt": "2026-12-21",
       "query": "cesium tungsten bronze CsxWO3 nanoparticle",
       "order": 9,
       "rank": 41
@@ -1348,7 +1348,7 @@
       ],
       "keywords": [],
       "source": "Crossref REST API",
-      "retrievedAt": "2026-12-19",
+      "retrievedAt": "2026-12-21",
       "query": "CsxWO3 transparent thermal insulation coating",
       "order": 9,
       "rank": 42
@@ -1374,7 +1374,7 @@
       ],
       "keywords": [],
       "source": "Crossref REST API",
-      "retrievedAt": "2026-12-19",
+      "retrievedAt": "2026-12-21",
       "query": "CsxWO3 transparent thermal insulation coating",
       "order": 17,
       "rank": 43
@@ -1400,7 +1400,7 @@
       ],
       "keywords": [],
       "source": "Crossref REST API",
-      "retrievedAt": "2026-12-19",
+      "retrievedAt": "2026-12-21",
       "query": "CsxWO3 transparent thermal insulation coating",
       "order": 20,
       "rank": 44
@@ -1426,7 +1426,7 @@
       ],
       "keywords": [],
       "source": "Crossref REST API",
-      "retrievedAt": "2026-12-19",
+      "retrievedAt": "2026-12-21",
       "query": "near-infrared shielding window film visible transmittance haze",
       "order": 6,
       "rank": 45
@@ -1455,7 +1455,7 @@
       ],
       "keywords": [],
       "source": "Crossref REST API",
-      "retrievedAt": "2026-12-19",
+      "retrievedAt": "2026-12-21",
       "query": "transparent thermal insulation glazing laminated glass",
       "order": 13,
       "rank": 46
@@ -1481,7 +1481,7 @@
       ],
       "keywords": [],
       "source": "Crossref REST API",
-      "retrievedAt": "2026-12-19",
+      "retrievedAt": "2026-12-21",
       "query": "transparent thermal insulation glazing laminated glass",
       "order": 16,
       "rank": 47
@@ -1510,7 +1510,7 @@
       ],
       "keywords": [],
       "source": "Crossref REST API",
-      "retrievedAt": "2026-12-19",
+      "retrievedAt": "2026-12-21",
       "query": "transparent thermal insulation glazing laminated glass",
       "order": 19,
       "rank": 48
@@ -1538,7 +1538,7 @@
       ],
       "keywords": [],
       "source": "Crossref REST API",
-      "retrievedAt": "2026-12-19",
+      "retrievedAt": "2026-12-21",
       "query": "radiative cooling porous polymer film",
       "order": 0,
       "rank": 49
@@ -1568,7 +1568,7 @@
       ],
       "keywords": [],
       "source": "Crossref REST API",
-      "retrievedAt": "2026-12-19",
+      "retrievedAt": "2026-12-21",
       "query": "radiative cooling porous polymer film",
       "order": 19,
       "rank": 50
@@ -1600,7 +1600,7 @@
       ],
       "keywords": [],
       "source": "Crossref REST API",
-      "retrievedAt": "2026-12-19",
+      "retrievedAt": "2026-12-21",
       "query": "silica microsphere radiative cooling paint",
       "order": 0,
       "rank": 51
@@ -1626,7 +1626,7 @@
       ],
       "keywords": [],
       "source": "Crossref REST API",
-      "retrievedAt": "2026-12-19",
+      "retrievedAt": "2026-12-21",
       "query": "silica microsphere radiative cooling paint",
       "order": 8,
       "rank": 52
@@ -1655,7 +1655,7 @@
       ],
       "keywords": [],
       "source": "Crossref REST API",
-      "retrievedAt": "2026-12-19",
+      "retrievedAt": "2026-12-21",
       "query": "silica microsphere radiative cooling paint",
       "order": 9,
       "rank": 53
@@ -1678,38 +1678,10 @@
       ],
       "keywords": [],
       "source": "Crossref REST API",
-      "retrievedAt": "2026-12-19",
+      "retrievedAt": "2026-12-21",
       "query": "radiative cooling barium sulfate particle solar reflectance",
       "order": 0,
       "rank": 54
-    },
-    {
-      "id": "lit-10-1016-j-scib-2026-06-014",
-      "title": "Scalable multispectral electrochromic skin integrating solar heating with radiative cooling for adaptive personal thermoregulation",
-      "authors": [
-        "Binbin Liu",
-        "Chao Han",
-        "Shengliang Zhang",
-        "Xiaogang Zhang"
-      ],
-      "authorCount": 4,
-      "journal": "Science Bulletin",
-      "publisher": "Elsevier BV",
-      "year": 2026,
-      "doi": "10.1016/j.scib.2026.06.014",
-      "url": "https://doi.org/10.1016/j.scib.2026.06.014",
-      "citations": 0,
-      "abstract": "",
-      "board": "rc",
-      "subs": [
-        "rc-2"
-      ],
-      "keywords": [],
-      "source": "Crossref REST API",
-      "retrievedAt": "2026-12-19",
-      "query": "radiative cooling slurry scalable manufacturing",
-      "order": 15,
-      "rank": 55
     },
     {
       "id": "lit-10-1002-smll-77062",
@@ -1738,7 +1710,35 @@
       ],
       "keywords": [],
       "source": "Crossref REST API",
-      "retrievedAt": "2026-12-19",
+      "retrievedAt": "2026-12-21",
+      "query": "radiative cooling slurry scalable manufacturing",
+      "order": 15,
+      "rank": 55
+    },
+    {
+      "id": "lit-10-1016-j-scib-2026-06-014",
+      "title": "Scalable multispectral electrochromic skin integrating solar heating with radiative cooling for adaptive personal thermoregulation",
+      "authors": [
+        "Binbin Liu",
+        "Chao Han",
+        "Shengliang Zhang",
+        "Xiaogang Zhang"
+      ],
+      "authorCount": 4,
+      "journal": "Science Bulletin",
+      "publisher": "Elsevier BV",
+      "year": 2026,
+      "doi": "10.1016/j.scib.2026.06.014",
+      "url": "https://doi.org/10.1016/j.scib.2026.06.014",
+      "citations": 0,
+      "abstract": "",
+      "board": "rc",
+      "subs": [
+        "rc-2"
+      ],
+      "keywords": [],
+      "source": "Crossref REST API",
+      "retrievedAt": "2026-12-21",
       "query": "radiative cooling slurry scalable manufacturing",
       "order": 16,
       "rank": 56
@@ -1768,7 +1768,7 @@
       ],
       "keywords": [],
       "source": "Crossref REST API",
-      "retrievedAt": "2026-12-19",
+      "retrievedAt": "2026-12-21",
       "query": "radiative cooling building energy saving simulation",
       "order": 20,
       "rank": 57
@@ -1798,7 +1798,7 @@
       ],
       "keywords": [],
       "source": "Crossref REST API",
-      "retrievedAt": "2026-12-19",
+      "retrievedAt": "2026-12-21",
       "query": "radiative cooling personal thermal management textile",
       "order": 11,
       "rank": 58
@@ -1826,7 +1826,7 @@
       ],
       "keywords": [],
       "source": "Crossref REST API",
-      "retrievedAt": "2026-12-19",
+      "retrievedAt": "2026-12-21",
       "query": "radiative cooling personal thermal management textile",
       "order": 13,
       "rank": 59
@@ -1856,7 +1856,7 @@
       ],
       "keywords": [],
       "source": "Crossref REST API",
-      "retrievedAt": "2026-12-19",
+      "retrievedAt": "2026-12-21",
       "query": "radiative cooling personal thermal management textile",
       "order": 15,
       "rank": 60
@@ -1886,7 +1886,7 @@
       ],
       "keywords": [],
       "source": "Crossref REST API",
-      "retrievedAt": "2026-12-19",
+      "retrievedAt": "2026-12-21",
       "query": "radiative cooling cooling power measurement standard",
       "order": 17,
       "rank": 61
@@ -1911,7 +1911,7 @@
       ],
       "keywords": [],
       "source": "Crossref REST API",
-      "retrievedAt": "2026-12-19",
+      "retrievedAt": "2026-12-21",
       "query": "colored radiative cooling coating optical design",
       "order": 1,
       "rank": 62
@@ -1941,7 +1941,7 @@
       ],
       "keywords": [],
       "source": "Crossref REST API",
-      "retrievedAt": "2026-12-19",
+      "retrievedAt": "2026-12-21",
       "query": "colored radiative cooling coating optical design",
       "order": 17,
       "rank": 63
@@ -1971,7 +1971,7 @@
       ],
       "keywords": [],
       "source": "Crossref REST API",
-      "retrievedAt": "2026-12-19",
+      "retrievedAt": "2026-12-21",
       "query": "radiative cooling ceramic hollow microsphere composite",
       "order": 9,
       "rank": 64
@@ -2002,7 +2002,7 @@
       ],
       "keywords": [],
       "source": "Crossref REST API",
-      "retrievedAt": "2026-12-19",
+      "retrievedAt": "2026-12-21",
       "query": "radiative cooling cooling power measurement standard",
       "order": 21,
       "rank": 65
@@ -2029,7 +2029,7 @@
       ],
       "keywords": [],
       "source": "Crossref REST API",
-      "retrievedAt": "2026-12-19",
+      "retrievedAt": "2026-12-21",
       "query": "colored radiative cooling coating optical design",
       "order": 6,
       "rank": 66
@@ -2059,7 +2059,7 @@
       ],
       "keywords": [],
       "source": "Crossref REST API",
-      "retrievedAt": "2026-12-19",
+      "retrievedAt": "2026-12-21",
       "query": "radiative cooling barium sulfate particle solar reflectance",
       "order": 18,
       "rank": 67
@@ -2088,7 +2088,7 @@
       ],
       "keywords": [],
       "source": "Crossref REST API",
-      "retrievedAt": "2026-12-19",
+      "retrievedAt": "2026-12-21",
       "query": "silica microsphere radiative cooling paint",
       "order": 19,
       "rank": 68
@@ -2118,9 +2118,9 @@
       ],
       "keywords": [],
       "source": "Crossref REST API",
-      "retrievedAt": "2026-12-19",
+      "retrievedAt": "2026-12-21",
       "query": "radiative cooling personal thermal management textile",
-      "order": 9,
+      "order": 10,
       "rank": 69
     },
     {
@@ -2148,7 +2148,7 @@
       ],
       "keywords": [],
       "source": "Crossref REST API",
-      "retrievedAt": "2026-12-19",
+      "retrievedAt": "2026-12-21",
       "query": "radiative cooling barium sulfate particle solar reflectance",
       "order": 10,
       "rank": 70
@@ -2180,7 +2180,7 @@
       ],
       "keywords": [],
       "source": "Crossref REST API",
-      "retrievedAt": "2026-12-19",
+      "retrievedAt": "2026-12-21",
       "query": "radiative cooling ceramic hollow microsphere composite",
       "order": 20,
       "rank": 71
@@ -2209,7 +2209,7 @@
       ],
       "keywords": [],
       "source": "Crossref REST API",
-      "retrievedAt": "2026-12-19",
+      "retrievedAt": "2026-12-21",
       "query": "silica microsphere radiative cooling paint",
       "order": 7,
       "rank": 72
@@ -2238,7 +2238,7 @@
       ],
       "keywords": [],
       "source": "Crossref REST API",
-      "retrievedAt": "2026-12-19",
+      "retrievedAt": "2026-12-21",
       "query": "silica microsphere radiative cooling paint",
       "order": 14,
       "rank": 73
@@ -2269,7 +2269,7 @@
       ],
       "keywords": [],
       "source": "Crossref REST API",
-      "retrievedAt": "2026-12-19",
+      "retrievedAt": "2026-12-21",
       "query": "radiative cooling cooling power measurement standard",
       "order": 10,
       "rank": 74
@@ -2298,7 +2298,7 @@
       ],
       "keywords": [],
       "source": "Crossref REST API",
-      "retrievedAt": "2026-12-19",
+      "retrievedAt": "2026-12-21",
       "query": "radiative cooling barium sulfate particle solar reflectance",
       "order": 7,
       "rank": 75
@@ -2328,7 +2328,7 @@
       ],
       "keywords": [],
       "source": "Crossref REST API",
-      "retrievedAt": "2026-12-19",
+      "retrievedAt": "2026-12-21",
       "query": "radiative cooling ceramic hollow microsphere composite",
       "order": 6,
       "rank": 76
@@ -2355,7 +2355,7 @@
       ],
       "keywords": [],
       "source": "Crossref REST API",
-      "retrievedAt": "2026-12-19",
+      "retrievedAt": "2026-12-21",
       "query": "radiative cooling barium sulfate particle solar reflectance",
       "order": 17,
       "rank": 77
@@ -2385,7 +2385,7 @@
       ],
       "keywords": [],
       "source": "Crossref REST API",
-      "retrievedAt": "2026-12-19",
+      "retrievedAt": "2026-12-21",
       "query": "tungsten bronze electrochromic near infrared absorption",
       "order": 15,
       "rank": 78
@@ -2416,7 +2416,7 @@
       ],
       "keywords": [],
       "source": "Crossref REST API",
-      "retrievedAt": "2026-12-19",
+      "retrievedAt": "2026-12-21",
       "query": "passive daytime radiative cooling coating",
       "order": 17,
       "rank": 79
@@ -2443,7 +2443,7 @@
       ],
       "keywords": [],
       "source": "Crossref REST API",
-      "retrievedAt": "2026-12-19",
+      "retrievedAt": "2026-12-21",
       "query": "near-infrared shielding window film visible transmittance haze",
       "order": 3,
       "rank": 80
@@ -2472,7 +2472,7 @@
       ],
       "keywords": [],
       "source": "Crossref REST API",
-      "retrievedAt": "2026-12-19",
+      "retrievedAt": "2026-12-21",
       "query": "radiative cooling building energy saving simulation",
       "order": 4,
       "rank": 81
@@ -2500,7 +2500,7 @@
       ],
       "keywords": [],
       "source": "Crossref REST API",
-      "retrievedAt": "2026-12-19",
+      "retrievedAt": "2026-12-21",
       "query": "radiative cooling porous polymer film",
       "order": 16,
       "rank": 82
@@ -2526,7 +2526,7 @@
       ],
       "keywords": [],
       "source": "Crossref REST API",
-      "retrievedAt": "2026-12-19",
+      "retrievedAt": "2026-12-21",
       "query": "radiative cooling slurry scalable manufacturing",
       "order": 6,
       "rank": 83
@@ -2553,7 +2553,7 @@
       ],
       "keywords": [],
       "source": "Crossref REST API",
-      "retrievedAt": "2026-12-19",
+      "retrievedAt": "2026-12-21",
       "query": "radiative cooling building energy saving simulation",
       "order": 2,
       "rank": 84
@@ -2581,7 +2581,7 @@
       ],
       "keywords": [],
       "source": "Crossref REST API",
-      "retrievedAt": "2026-12-19",
+      "retrievedAt": "2026-12-21",
       "query": "radiative cooling building energy saving simulation",
       "order": 0,
       "rank": 85
@@ -2611,7 +2611,7 @@
       ],
       "keywords": [],
       "source": "Crossref REST API",
-      "retrievedAt": "2026-12-19",
+      "retrievedAt": "2026-12-21",
       "query": "near-infrared shielding window film visible transmittance haze",
       "order": 1,
       "rank": 86
@@ -2642,7 +2642,7 @@
       ],
       "keywords": [],
       "source": "Crossref REST API",
-      "retrievedAt": "2026-12-19",
+      "retrievedAt": "2026-12-21",
       "query": "silica microsphere radiative cooling paint",
       "order": 3,
       "rank": 87
@@ -2675,9 +2675,9 @@
       ],
       "keywords": [],
       "source": "Crossref REST API",
-      "retrievedAt": "2026-12-19",
+      "retrievedAt": "2026-12-21",
       "query": "radiative cooling slurry scalable manufacturing",
-      "order": 9,
+      "order": 11,
       "rank": 88
     },
     {
@@ -2705,7 +2705,7 @@
       ],
       "keywords": [],
       "source": "Crossref REST API",
-      "retrievedAt": "2026-12-19",
+      "retrievedAt": "2026-12-21",
       "query": "transparent thermal insulation glazing laminated glass",
       "order": 20,
       "rank": 89
@@ -2733,7 +2733,7 @@
       ],
       "keywords": [],
       "source": "Crossref REST API",
-      "retrievedAt": "2026-12-19",
+      "retrievedAt": "2026-12-21",
       "query": "radiative cooling porous polymer film",
       "order": 1,
       "rank": 90
@@ -2761,7 +2761,7 @@
       ],
       "keywords": [],
       "source": "Crossref REST API",
-      "retrievedAt": "2026-12-19",
+      "retrievedAt": "2026-12-21",
       "query": "radiative cooling cooling power measurement standard",
       "order": 9,
       "rank": 91
@@ -2788,7 +2788,7 @@
       ],
       "keywords": [],
       "source": "Crossref REST API",
-      "retrievedAt": "2026-12-19",
+      "retrievedAt": "2026-12-21",
       "query": "cesium tungsten bronze near-infrared shielding",
       "order": 9,
       "rank": 92
@@ -2814,7 +2814,7 @@
       ],
       "keywords": [],
       "source": "Crossref REST API",
-      "retrievedAt": "2026-12-19",
+      "retrievedAt": "2026-12-21",
       "query": "radiative cooling porous polymer film",
       "order": 8,
       "rank": 93
@@ -2843,9 +2843,9 @@
       ],
       "keywords": [],
       "source": "Crossref REST API",
-      "retrievedAt": "2026-12-19",
+      "retrievedAt": "2026-12-21",
       "query": "subambient daytime radiative cooling emitter design",
-      "order": 19,
+      "order": 20,
       "rank": 94
     },
     {
@@ -2875,7 +2875,7 @@
       ],
       "keywords": [],
       "source": "Crossref REST API",
-      "retrievedAt": "2026-12-19",
+      "retrievedAt": "2026-12-21",
       "query": "cesium tungsten bronze CsxWO3 nanoparticle",
       "order": 4,
       "rank": 95
@@ -2903,35 +2903,10 @@
       ],
       "keywords": [],
       "source": "Crossref REST API",
-      "retrievedAt": "2026-12-19",
+      "retrievedAt": "2026-12-21",
       "query": "CsxWO3 transparent thermal insulation coating",
       "order": 8,
       "rank": 96
-    },
-    {
-      "id": "lit-10-33552-ahm-2025-02-000550",
-      "title": "Assessment of Oil Spill Dispersion and Weathering Processes in Saronic Gulf",
-      "authors": [
-        "Vassilios Papaioannou"
-      ],
-      "authorCount": 1,
-      "journal": "Advances in Hydrology & Meteorology",
-      "publisher": "Iris Publishers LLC",
-      "year": 2025,
-      "doi": "10.33552/ahm.2025.02.000550",
-      "url": "https://doi.org/10.33552/ahm.2025.02.000550",
-      "citations": 4,
-      "abstract": "",
-      "board": "dc",
-      "subs": [
-        "dc-2"
-      ],
-      "keywords": [],
-      "source": "Crossref REST API",
-      "retrievedAt": "2026-12-19",
-      "query": "nanoparticle dispersion coating durability weathering",
-      "order": 21,
-      "rank": 97
     },
     {
       "id": "lit-10-1016-j-matlet-2025-138560",
@@ -2955,10 +2930,10 @@
       ],
       "keywords": [],
       "source": "Crossref REST API",
-      "retrievedAt": "2026-12-19",
+      "retrievedAt": "2026-12-21",
       "query": "radiative cooling barium sulfate particle solar reflectance",
       "order": 1,
-      "rank": 98
+      "rank": 97
     },
     {
       "id": "lit-10-1002-eem2-70155",
@@ -2982,10 +2957,10 @@
       ],
       "keywords": [],
       "source": "Crossref REST API",
-      "retrievedAt": "2026-12-19",
+      "retrievedAt": "2026-12-21",
       "query": "radiative cooling building energy saving simulation",
       "order": 7,
-      "rank": 99
+      "rank": 98
     },
     {
       "id": "lit-10-1016-j-enbuild-2025-116214",
@@ -3010,10 +2985,10 @@
       ],
       "keywords": [],
       "source": "Crossref REST API",
-      "retrievedAt": "2026-12-19",
+      "retrievedAt": "2026-12-21",
       "query": "radiative cooling cooling power measurement standard",
       "order": 12,
-      "rank": 100
+      "rank": 99
     },
     {
       "id": "lit-10-1002-adom-202402827",
@@ -3038,10 +3013,10 @@
       ],
       "keywords": [],
       "source": "Crossref REST API",
-      "retrievedAt": "2026-12-19",
+      "retrievedAt": "2026-12-21",
       "query": "colored radiative cooling coating optical design",
       "order": 5,
-      "rank": 101
+      "rank": 100
     },
     {
       "id": "lit-10-1002-app-58121",
@@ -3066,10 +3041,10 @@
       ],
       "keywords": [],
       "source": "Crossref REST API",
-      "retrievedAt": "2026-12-19",
+      "retrievedAt": "2026-12-21",
       "query": "radiative cooling porous polymer film",
       "order": 13,
-      "rank": 102
+      "rank": 101
     },
     {
       "id": "lit-10-1016-j-jobe-2025-114001",
@@ -3093,10 +3068,10 @@
       ],
       "keywords": [],
       "source": "Crossref REST API",
-      "retrievedAt": "2026-12-19",
+      "retrievedAt": "2026-12-21",
       "query": "silica microsphere radiative cooling paint",
       "order": 6,
-      "rank": 103
+      "rank": 102
     },
     {
       "id": "lit-10-3390-solids6030037",
@@ -3119,10 +3094,10 @@
       ],
       "keywords": [],
       "source": "Crossref REST API",
-      "retrievedAt": "2026-12-19",
+      "retrievedAt": "2026-12-21",
       "query": "radiative cooling personal thermal management textile",
-      "order": 7,
-      "rank": 104
+      "order": 6,
+      "rank": 103
     },
     {
       "id": "lit-10-1016-j-cej-2025-171497",
@@ -3149,10 +3124,10 @@
       ],
       "keywords": [],
       "source": "Crossref REST API",
-      "retrievedAt": "2026-12-19",
+      "retrievedAt": "2026-12-21",
       "query": "radiative cooling film roll-to-roll fabrication",
       "order": 2,
-      "rank": 105
+      "rank": 104
     },
     {
       "id": "lit-10-3390-polym17212907",
@@ -3179,10 +3154,10 @@
       ],
       "keywords": [],
       "source": "Crossref REST API",
-      "retrievedAt": "2026-12-19",
+      "retrievedAt": "2026-12-21",
       "query": "radiative cooling film roll-to-roll fabrication",
       "order": 21,
-      "rank": 106
+      "rank": 105
     },
     {
       "id": "lit-10-1016-j-csite-2025-106439",
@@ -3205,10 +3180,10 @@
       ],
       "keywords": [],
       "source": "Crossref REST API",
-      "retrievedAt": "2026-12-19",
+      "retrievedAt": "2026-12-21",
       "query": "transparent thermal insulation glazing laminated glass",
       "order": 18,
-      "rank": 107
+      "rank": 106
     },
     {
       "id": "lit-10-1016-j-surfin-2025-105880",
@@ -3232,10 +3207,10 @@
       ],
       "keywords": [],
       "source": "Crossref REST API",
-      "retrievedAt": "2026-12-19",
+      "retrievedAt": "2026-12-21",
       "query": "radiative cooling porous polymer film",
       "order": 14,
-      "rank": 108
+      "rank": 107
     },
     {
       "id": "lit-10-1016-j-mlblux-2025-100249",
@@ -3263,10 +3238,10 @@
       ],
       "keywords": [],
       "source": "Crossref REST API",
-      "retrievedAt": "2026-12-19",
+      "retrievedAt": "2026-12-21",
       "query": "cesium tungsten bronze near-infrared shielding",
       "order": 13,
-      "rank": 109
+      "rank": 108
     },
     {
       "id": "lit-10-1016-j-matchemphys-2025-130715",
@@ -3294,10 +3269,10 @@
       ],
       "keywords": [],
       "source": "Crossref REST API",
-      "retrievedAt": "2026-12-19",
+      "retrievedAt": "2026-12-21",
       "query": "cesium tungsten bronze near-infrared shielding",
       "order": 15,
-      "rank": 110
+      "rank": 109
     },
     {
       "id": "lit-10-1016-j-matlet-2025-138911",
@@ -3323,10 +3298,10 @@
       ],
       "keywords": [],
       "source": "Crossref REST API",
-      "retrievedAt": "2026-12-19",
+      "retrievedAt": "2026-12-21",
       "query": "tungsten bronze nanoparticle solar control film",
       "order": 15,
-      "rank": 111
+      "rank": 110
     },
     {
       "id": "lit-10-3390-coatings15030340",
@@ -3354,10 +3329,10 @@
       ],
       "keywords": [],
       "source": "Crossref REST API",
-      "retrievedAt": "2026-12-19",
+      "retrievedAt": "2026-12-21",
       "query": "radiative cooling ceramic hollow microsphere composite",
       "order": 2,
-      "rank": 112
+      "rank": 111
     },
     {
       "id": "lit-10-12732-ijam-v38i12s-1644",
@@ -3380,10 +3355,10 @@
       ],
       "keywords": [],
       "source": "Crossref REST API",
-      "retrievedAt": "2026-12-19",
+      "retrievedAt": "2026-12-21",
       "query": "CsxWO3 transparent thermal insulation coating",
       "order": 21,
-      "rank": 113
+      "rank": 112
     },
     {
       "id": "lit-10-36463-idw-2025-1171",
@@ -3406,10 +3381,10 @@
       ],
       "keywords": [],
       "source": "Crossref REST API",
-      "retrievedAt": "2026-12-19",
+      "retrievedAt": "2026-12-21",
       "query": "tungsten bronze electrochromic near infrared absorption",
       "order": 21,
-      "rank": 114
+      "rank": 113
     },
     {
       "id": "lit-10-1007-s40940-025-00311-5",
@@ -3432,10 +3407,10 @@
       ],
       "keywords": [],
       "source": "Crossref REST API",
-      "retrievedAt": "2026-12-19",
+      "retrievedAt": "2026-12-21",
       "query": "transparent thermal insulation glazing laminated glass",
       "order": 0,
-      "rank": 115
+      "rank": 114
     },
     {
       "id": "lit-10-3390-buildings15111766",
@@ -3460,10 +3435,10 @@
       ],
       "keywords": [],
       "source": "Crossref REST API",
-      "retrievedAt": "2026-12-19",
+      "retrievedAt": "2026-12-21",
       "query": "transparent thermal insulation glazing laminated glass",
       "order": 8,
-      "rank": 116
+      "rank": 115
     },
     {
       "id": "lit-10-29070-cvtn3j60",
@@ -3488,10 +3463,10 @@
       ],
       "keywords": [],
       "source": "Crossref REST API",
-      "retrievedAt": "2026-12-19",
+      "retrievedAt": "2026-12-21",
       "query": "silica microsphere radiative cooling paint",
       "order": 15,
-      "rank": 117
+      "rank": 116
     },
     {
       "id": "lit-10-14445-23948884-ijmse-v11i3p102",
@@ -3512,10 +3487,10 @@
       ],
       "keywords": [],
       "source": "Crossref REST API",
-      "retrievedAt": "2026-12-19",
+      "retrievedAt": "2026-12-21",
       "query": "silica microsphere radiative cooling paint",
       "order": 16,
-      "rank": 118
+      "rank": 117
     },
     {
       "id": "lit-10-1149-ma2025-021139mtgabs",
@@ -3542,10 +3517,10 @@
       ],
       "keywords": [],
       "source": "Crossref REST API",
-      "retrievedAt": "2026-12-19",
+      "retrievedAt": "2026-12-21",
       "query": "radiative cooling slurry scalable manufacturing",
       "order": 13,
-      "rank": 119
+      "rank": 118
     },
     {
       "id": "lit-10-1360-csb-2025-0272",
@@ -3574,10 +3549,10 @@
       ],
       "keywords": [],
       "source": "Crossref REST API",
-      "retrievedAt": "2026-12-19",
+      "retrievedAt": "2026-12-21",
       "query": "colored radiative cooling coating optical design",
       "order": 10,
-      "rank": 120
+      "rank": 119
     },
     {
       "id": "lit-10-1007-s40820-024-01360-1",
@@ -3604,10 +3579,10 @@
       ],
       "keywords": [],
       "source": "Crossref REST API",
-      "retrievedAt": "2026-12-19",
+      "retrievedAt": "2026-12-21",
       "query": "radiative cooling personal thermal management textile",
       "order": 8,
-      "rank": 121
+      "rank": 120
     },
     {
       "id": "lit-10-1016-j-jechem-2023-11-016",
@@ -3635,10 +3610,10 @@
       ],
       "keywords": [],
       "source": "Crossref REST API",
-      "retrievedAt": "2026-12-19",
+      "retrievedAt": "2026-12-21",
       "query": "radiative cooling slurry scalable manufacturing",
       "order": 21,
-      "rank": 122
+      "rank": 121
     },
     {
       "id": "lit-10-1021-acsenergylett-4c00909",
@@ -3662,10 +3637,10 @@
       ],
       "keywords": [],
       "source": "Crossref REST API",
-      "retrievedAt": "2026-12-19",
+      "retrievedAt": "2026-12-21",
       "query": "subambient daytime radiative cooling emitter design",
       "order": 1,
-      "rank": 123
+      "rank": 122
     },
     {
       "id": "lit-10-1016-j-apenergy-2024-122672",
@@ -3690,10 +3665,10 @@
       ],
       "keywords": [],
       "source": "Crossref REST API",
-      "retrievedAt": "2026-12-19",
+      "retrievedAt": "2026-12-21",
       "query": "radiative cooling building energy saving simulation",
       "order": 19,
-      "rank": 124
+      "rank": 123
     },
     {
       "id": "lit-10-1002-adom-202303296",
@@ -3721,10 +3696,10 @@
       ],
       "keywords": [],
       "source": "Crossref REST API",
-      "retrievedAt": "2026-12-19",
+      "retrievedAt": "2026-12-21",
       "query": "colored radiative cooling coating optical design",
       "order": 2,
-      "rank": 125
+      "rank": 124
     },
     {
       "id": "lit-10-1002-smll-202306823",
@@ -3751,10 +3726,10 @@
       ],
       "keywords": [],
       "source": "Crossref REST API",
-      "retrievedAt": "2026-12-19",
+      "retrievedAt": "2026-12-21",
       "query": "near-infrared shielding window film visible transmittance haze",
       "order": 19,
-      "rank": 126
+      "rank": 125
     },
     {
       "id": "lit-10-1016-j-cej-2024-156713",
@@ -3779,10 +3754,10 @@
       ],
       "keywords": [],
       "source": "Crossref REST API",
-      "retrievedAt": "2026-12-19",
+      "retrievedAt": "2026-12-21",
       "query": "radiative cooling personal thermal management textile",
       "order": 16,
-      "rank": 127
+      "rank": 126
     },
     {
       "id": "lit-10-1016-j-cej-2024-152637",
@@ -3807,10 +3782,10 @@
       ],
       "keywords": [],
       "source": "Crossref REST API",
-      "retrievedAt": "2026-12-19",
+      "retrievedAt": "2026-12-21",
       "query": "radiative cooling personal thermal management textile",
       "order": 0,
-      "rank": 128
+      "rank": 127
     },
     {
       "id": "lit-10-1016-j-enbuild-2023-113764",
@@ -3837,10 +3812,10 @@
       ],
       "keywords": [],
       "source": "Crossref REST API",
-      "retrievedAt": "2026-12-19",
+      "retrievedAt": "2026-12-21",
       "query": "radiative cooling building energy saving simulation",
       "order": 10,
-      "rank": 129
+      "rank": 128
     },
     {
       "id": "lit-10-1016-j-compscitech-2024-110566",
@@ -3866,10 +3841,10 @@
       ],
       "keywords": [],
       "source": "Crossref REST API",
-      "retrievedAt": "2026-12-19",
+      "retrievedAt": "2026-12-21",
       "query": "passive daytime radiative cooling coating",
       "order": 12,
-      "rank": 130
+      "rank": 129
     },
     {
       "id": "lit-10-1016-j-solener-2024-112545",
@@ -3893,10 +3868,10 @@
       ],
       "keywords": [],
       "source": "Crossref REST API",
-      "retrievedAt": "2026-12-19",
+      "retrievedAt": "2026-12-21",
       "query": "radiative cooling barium sulfate particle solar reflectance",
       "order": 16,
-      "rank": 131
+      "rank": 130
     },
     {
       "id": "lit-10-1007-s12273-024-1137-2",
@@ -3923,10 +3898,10 @@
       ],
       "keywords": [],
       "source": "Crossref REST API",
-      "retrievedAt": "2026-12-19",
+      "retrievedAt": "2026-12-21",
       "query": "radiative cooling building energy saving simulation",
       "order": 16,
-      "rank": 132
+      "rank": 131
     },
     {
       "id": "lit-10-1016-j-mtphys-2024-101511",
@@ -3952,10 +3927,10 @@
       ],
       "keywords": [],
       "source": "Crossref REST API",
-      "retrievedAt": "2026-12-19",
+      "retrievedAt": "2026-12-21",
       "query": "radiative cooling personal thermal management textile",
-      "order": 18,
-      "rank": 133
+      "order": 20,
+      "rank": 132
     },
     {
       "id": "lit-10-1002-smll-202409611",
@@ -3984,10 +3959,10 @@
       ],
       "keywords": [],
       "source": "Crossref REST API",
-      "retrievedAt": "2026-12-19",
+      "retrievedAt": "2026-12-21",
       "query": "silica microsphere radiative cooling paint",
       "order": 5,
-      "rank": 134
+      "rank": 133
     },
     {
       "id": "lit-10-1515-nanoph-2023-0664",
@@ -4013,10 +3988,10 @@
       ],
       "keywords": [],
       "source": "Crossref REST API",
-      "retrievedAt": "2026-12-19",
+      "retrievedAt": "2026-12-21",
       "query": "silica microsphere radiative cooling paint",
       "order": 17,
-      "rank": 135
+      "rank": 134
     },
     {
       "id": "lit-10-1016-j-porgcoat-2024-108456",
@@ -4044,10 +4019,10 @@
       ],
       "keywords": [],
       "source": "Crossref REST API",
-      "retrievedAt": "2026-12-19",
+      "retrievedAt": "2026-12-21",
       "query": "radiative cooling ceramic hollow microsphere composite",
       "order": 1,
-      "rank": 136
+      "rank": 135
     },
     {
       "id": "lit-10-1016-j-solener-2024-112373",
@@ -4073,10 +4048,10 @@
       ],
       "keywords": [],
       "source": "Crossref REST API",
-      "retrievedAt": "2026-12-19",
+      "retrievedAt": "2026-12-21",
       "query": "tungsten bronze nanoparticle solar control film",
       "order": 11,
-      "rank": 137
+      "rank": 136
     },
     {
       "id": "lit-10-1039-d3tc03769j",
@@ -4101,10 +4076,10 @@
       ],
       "keywords": [],
       "source": "Crossref REST API",
-      "retrievedAt": "2026-12-19",
+      "retrievedAt": "2026-12-21",
       "query": "subambient daytime radiative cooling emitter design",
       "order": 13,
-      "rank": 138
+      "rank": 137
     },
     {
       "id": "lit-10-1016-j-solener-2024-112586",
@@ -4132,10 +4107,10 @@
       ],
       "keywords": [],
       "source": "Crossref REST API",
-      "retrievedAt": "2026-12-19",
+      "retrievedAt": "2026-12-21",
       "query": "passive daytime radiative cooling coating",
       "order": 7,
-      "rank": 139
+      "rank": 138
     },
     {
       "id": "lit-10-1016-j-solener-2024-112543",
@@ -4162,10 +4137,10 @@
       ],
       "keywords": [],
       "source": "Crossref REST API",
-      "retrievedAt": "2026-12-19",
+      "retrievedAt": "2026-12-21",
       "query": "tungsten bronze nanoparticle solar control film",
       "order": 4,
-      "rank": 140
+      "rank": 139
     },
     {
       "id": "lit-10-1016-j-enbuild-2024-114350",
@@ -4190,10 +4165,10 @@
       ],
       "keywords": [],
       "source": "Crossref REST API",
-      "retrievedAt": "2026-12-19",
+      "retrievedAt": "2026-12-21",
       "query": "radiative cooling building energy saving simulation",
       "order": 1,
-      "rank": 141
+      "rank": 140
     },
     {
       "id": "lit-10-1016-j-renene-2024-121800",
@@ -4218,10 +4193,10 @@
       ],
       "keywords": [],
       "source": "Crossref REST API",
-      "retrievedAt": "2026-12-19",
+      "retrievedAt": "2026-12-21",
       "query": "colored radiative cooling coating optical design",
       "order": 19,
-      "rank": 142
+      "rank": 141
     },
     {
       "id": "lit-10-1016-j-porgcoat-2023-108104",
@@ -4247,10 +4222,10 @@
       ],
       "keywords": [],
       "source": "Crossref REST API",
-      "retrievedAt": "2026-12-19",
+      "retrievedAt": "2026-12-21",
       "query": "CsxWO3 transparent thermal insulation coating",
-      "order": 15,
-      "rank": 143
+      "order": 14,
+      "rank": 142
     },
     {
       "id": "lit-10-1016-j-energy-2023-130186",
@@ -4276,10 +4251,10 @@
       ],
       "keywords": [],
       "source": "Crossref REST API",
-      "retrievedAt": "2026-12-19",
+      "retrievedAt": "2026-12-21",
       "query": "radiative cooling slurry scalable manufacturing",
       "order": 2,
-      "rank": 144
+      "rank": 143
     },
     {
       "id": "lit-10-1016-j-polymer-2024-126979",
@@ -4306,10 +4281,10 @@
       ],
       "keywords": [],
       "source": "Crossref REST API",
-      "retrievedAt": "2026-12-19",
+      "retrievedAt": "2026-12-21",
       "query": "radiative cooling porous polymer film",
       "order": 11,
-      "rank": 145
+      "rank": 144
     },
     {
       "id": "lit-10-1016-j-renene-2023-119820",
@@ -4334,10 +4309,10 @@
       ],
       "keywords": [],
       "source": "Crossref REST API",
-      "retrievedAt": "2026-12-19",
+      "retrievedAt": "2026-12-21",
       "query": "radiative cooling building energy saving simulation",
       "order": 9,
-      "rank": 146
+      "rank": 145
     },
     {
       "id": "lit-10-1002-adom-202401020",
@@ -4364,10 +4339,10 @@
       ],
       "keywords": [],
       "source": "Crossref REST API",
-      "retrievedAt": "2026-12-19",
+      "retrievedAt": "2026-12-21",
       "query": "colored radiative cooling coating optical design",
       "order": 3,
-      "rank": 147
+      "rank": 146
     },
     {
       "id": "lit-10-1016-j-indcrop-2024-119388",
@@ -4395,10 +4370,10 @@
       ],
       "keywords": [],
       "source": "Crossref REST API",
-      "retrievedAt": "2026-12-19",
+      "retrievedAt": "2026-12-21",
       "query": "radiative cooling ceramic hollow microsphere composite",
-      "order": 11,
-      "rank": 148
+      "order": 12,
+      "rank": 147
     },
     {
       "id": "lit-10-1515-nanoph-2023-0650",
@@ -4422,10 +4397,10 @@
       ],
       "keywords": [],
       "source": "Crossref REST API",
-      "retrievedAt": "2026-12-19",
+      "retrievedAt": "2026-12-21",
       "query": "radiative cooling cooling power measurement standard",
       "order": 11,
-      "rank": 149
+      "rank": 148
     },
     {
       "id": "lit-10-1016-j-mtphys-2024-101556",
@@ -4452,10 +4427,10 @@
       ],
       "keywords": [],
       "source": "Crossref REST API",
-      "retrievedAt": "2026-12-19",
+      "retrievedAt": "2026-12-21",
       "query": "passive daytime radiative cooling coating",
       "order": 18,
-      "rank": 150
+      "rank": 149
     },
     {
       "id": "lit-10-1007-s10118-024-3128-2",
@@ -4482,10 +4457,10 @@
       ],
       "keywords": [],
       "source": "Crossref REST API",
-      "retrievedAt": "2026-12-19",
+      "retrievedAt": "2026-12-21",
       "query": "radiative cooling porous polymer film",
       "order": 9,
-      "rank": 151
+      "rank": 150
     },
     {
       "id": "lit-10-1016-j-xcrp-2024-101876",
@@ -4512,10 +4487,10 @@
       ],
       "keywords": [],
       "source": "Crossref REST API",
-      "retrievedAt": "2026-12-19",
+      "retrievedAt": "2026-12-21",
       "query": "subambient daytime radiative cooling emitter design",
-      "order": 8,
-      "rank": 152
+      "order": 10,
+      "rank": 151
     },
     {
       "id": "lit-10-1016-j-jobe-2024-109174",
@@ -4542,10 +4517,10 @@
       ],
       "keywords": [],
       "source": "Crossref REST API",
-      "retrievedAt": "2026-12-19",
+      "retrievedAt": "2026-12-21",
       "query": "radiative cooling building energy saving simulation",
       "order": 13,
-      "rank": 153
+      "rank": 152
     },
     {
       "id": "lit-10-1016-j-polymer-2024-127327",
@@ -4573,10 +4548,10 @@
       ],
       "keywords": [],
       "source": "Crossref REST API",
-      "retrievedAt": "2026-12-19",
+      "retrievedAt": "2026-12-21",
       "query": "passive daytime radiative cooling coating",
       "order": 6,
-      "rank": 154
+      "rank": 153
     },
     {
       "id": "lit-10-1016-j-addma-2024-104392",
@@ -4603,10 +4578,10 @@
       ],
       "keywords": [],
       "source": "Crossref REST API",
-      "retrievedAt": "2026-12-19",
+      "retrievedAt": "2026-12-21",
       "query": "radiative cooling slurry scalable manufacturing",
       "order": 20,
-      "rank": 155
+      "rank": 154
     },
     {
       "id": "lit-10-1007-s10570-024-06248-2",
@@ -4631,10 +4606,10 @@
       ],
       "keywords": [],
       "source": "Crossref REST API",
-      "retrievedAt": "2026-12-19",
+      "retrievedAt": "2026-12-21",
       "query": "radiative cooling personal thermal management textile",
-      "order": 10,
-      "rank": 156
+      "order": 9,
+      "rank": 155
     },
     {
       "id": "lit-10-1021-acs-inorgchem-3c03666",
@@ -4661,10 +4636,10 @@
       ],
       "keywords": [],
       "source": "Crossref REST API",
-      "retrievedAt": "2026-12-19",
+      "retrievedAt": "2026-12-21",
       "query": "cesium tungsten bronze near-infrared shielding",
       "order": 19,
-      "rank": 157
+      "rank": 156
     },
     {
       "id": "lit-10-1016-j-solener-2024-113071",
@@ -4690,10 +4665,10 @@
       ],
       "keywords": [],
       "source": "Crossref REST API",
-      "retrievedAt": "2026-12-19",
+      "retrievedAt": "2026-12-21",
       "query": "tungsten bronze nanoparticle solar control film",
       "order": 5,
-      "rank": 158
+      "rank": 157
     },
     {
       "id": "lit-10-1016-j-jallcom-2024-174846",
@@ -4718,10 +4693,10 @@
       ],
       "keywords": [],
       "source": "Crossref REST API",
-      "retrievedAt": "2026-12-19",
+      "retrievedAt": "2026-12-21",
       "query": "radiative cooling ceramic hollow microsphere composite",
       "order": 5,
-      "rank": 159
+      "rank": 158
     },
     {
       "id": "lit-10-1021-acsaem-4c01474",
@@ -4749,10 +4724,10 @@
       ],
       "keywords": [],
       "source": "Crossref REST API",
-      "retrievedAt": "2026-12-19",
+      "retrievedAt": "2026-12-21",
       "query": "transparent heat insulation coating glass energy saving",
       "order": 10,
-      "rank": 160
+      "rank": 159
     },
     {
       "id": "lit-10-1016-j-optmat-2024-116091",
@@ -4778,10 +4753,10 @@
       ],
       "keywords": [],
       "source": "Crossref REST API",
-      "retrievedAt": "2026-12-19",
+      "retrievedAt": "2026-12-21",
       "query": "near-infrared shielding window film visible transmittance haze",
       "order": 13,
-      "rank": 161
+      "rank": 160
     },
     {
       "id": "lit-10-3390-mi15030292",
@@ -4807,10 +4782,10 @@
       ],
       "keywords": [],
       "source": "Crossref REST API",
-      "retrievedAt": "2026-12-19",
+      "retrievedAt": "2026-12-21",
       "query": "radiative cooling barium sulfate particle solar reflectance",
       "order": 12,
-      "rank": 162
+      "rank": 161
     },
     {
       "id": "lit-10-1016-j-enbuild-2024-114768",
@@ -4836,10 +4811,10 @@
       ],
       "keywords": [],
       "source": "Crossref REST API",
-      "retrievedAt": "2026-12-19",
+      "retrievedAt": "2026-12-21",
       "query": "radiative cooling cooling power measurement standard",
-      "order": 6,
-      "rank": 163
+      "order": 7,
+      "rank": 162
     },
     {
       "id": "lit-10-1016-j-ceramint-2024-08-406",
@@ -4866,10 +4841,10 @@
       ],
       "keywords": [],
       "source": "Crossref REST API",
-      "retrievedAt": "2026-12-19",
+      "retrievedAt": "2026-12-21",
       "query": "near-infrared shielding window film visible transmittance haze",
       "order": 18,
-      "rank": 164
+      "rank": 163
     },
     {
       "id": "lit-10-1002-smll-202403249",
@@ -4895,10 +4870,10 @@
       ],
       "keywords": [],
       "source": "Crossref REST API",
-      "retrievedAt": "2026-12-19",
+      "retrievedAt": "2026-12-21",
       "query": "radiative cooling personal thermal management textile",
-      "order": 6,
-      "rank": 165
+      "order": 7,
+      "rank": 164
     },
     {
       "id": "lit-10-1016-j-joule-2024-04-011",
@@ -4922,10 +4897,10 @@
       ],
       "keywords": [],
       "source": "Crossref REST API",
-      "retrievedAt": "2026-12-19",
+      "retrievedAt": "2026-12-21",
       "query": "radiative cooling cooling power measurement standard",
       "order": 4,
-      "rank": 166
+      "rank": 165
     },
     {
       "id": "lit-10-1088-1361-6463-ad17a2",
@@ -4952,10 +4927,10 @@
       ],
       "keywords": [],
       "source": "Crossref REST API",
-      "retrievedAt": "2026-12-19",
+      "retrievedAt": "2026-12-21",
       "query": "cesium tungsten bronze near-infrared shielding",
       "order": 3,
-      "rank": 167
+      "rank": 166
     },
     {
       "id": "lit-10-1016-j-ijleo-2024-172098",
@@ -4978,10 +4953,10 @@
       ],
       "keywords": [],
       "source": "Crossref REST API",
-      "retrievedAt": "2026-12-19",
+      "retrievedAt": "2026-12-21",
       "query": "passive daytime radiative cooling coating",
       "order": 5,
-      "rank": 168
+      "rank": 167
     },
     {
       "id": "lit-10-1016-j-mtcomm-2024-108918",
@@ -5009,10 +4984,10 @@
       ],
       "keywords": [],
       "source": "Crossref REST API",
-      "retrievedAt": "2026-12-19",
+      "retrievedAt": "2026-12-21",
       "query": "passive daytime radiative cooling coating",
       "order": 10,
-      "rank": 169
+      "rank": 168
     },
     {
       "id": "lit-10-1016-j-jqsrt-2023-108797",
@@ -5039,10 +5014,10 @@
       ],
       "keywords": [],
       "source": "Crossref REST API",
-      "retrievedAt": "2026-12-19",
+      "retrievedAt": "2026-12-21",
       "query": "colored radiative cooling coating optical design",
       "order": 9,
-      "rank": 170
+      "rank": 169
     },
     {
       "id": "lit-10-1088-1681-7575-ad60ca",
@@ -5067,10 +5042,10 @@
       ],
       "keywords": [],
       "source": "Crossref REST API",
-      "retrievedAt": "2026-12-19",
+      "retrievedAt": "2026-12-21",
       "query": "near-infrared shielding window film visible transmittance haze",
       "order": 7,
-      "rank": 171
+      "rank": 170
     },
     {
       "id": "lit-10-1016-j-jobe-2024-109620",
@@ -5096,10 +5071,10 @@
       ],
       "keywords": [],
       "source": "Crossref REST API",
-      "retrievedAt": "2026-12-19",
+      "retrievedAt": "2026-12-21",
       "query": "radiative cooling building energy saving simulation",
       "order": 12,
-      "rank": 172
+      "rank": 171
     },
     {
       "id": "lit-10-1016-j-optmat-2023-114751",
@@ -5122,10 +5097,10 @@
       ],
       "keywords": [],
       "source": "Crossref REST API",
-      "retrievedAt": "2026-12-19",
+      "retrievedAt": "2026-12-21",
       "query": "colored radiative cooling coating optical design",
       "order": 4,
-      "rank": 173
+      "rank": 172
     },
     {
       "id": "lit-10-1016-j-mtla-2024-102249",
@@ -5152,10 +5127,10 @@
       ],
       "keywords": [],
       "source": "Crossref REST API",
-      "retrievedAt": "2026-12-19",
+      "retrievedAt": "2026-12-21",
       "query": "tungsten bronze nanoparticle solar control film",
       "order": 6,
-      "rank": 174
+      "rank": 173
     },
     {
       "id": "lit-10-1016-j-heliyon-2024-e37094",
@@ -5180,10 +5155,10 @@
       ],
       "keywords": [],
       "source": "Crossref REST API",
-      "retrievedAt": "2026-12-19",
+      "retrievedAt": "2026-12-21",
       "query": "tungsten bronze electrochromic near infrared absorption",
       "order": 8,
-      "rank": 175
+      "rank": 174
     },
     {
       "id": "lit-10-1051-photon-202412856",
@@ -5206,10 +5181,10 @@
       ],
       "keywords": [],
       "source": "Crossref REST API",
-      "retrievedAt": "2026-12-19",
+      "retrievedAt": "2026-12-21",
       "query": "passive daytime radiative cooling coating",
       "order": 3,
-      "rank": 176
+      "rank": 175
     },
     {
       "id": "lit-10-62051--ijmsts-v1n1-01",
@@ -5236,10 +5211,10 @@
       ],
       "keywords": [],
       "source": "Crossref REST API",
-      "retrievedAt": "2026-12-19",
+      "retrievedAt": "2026-12-21",
       "query": "radiative cooling porous polymer film",
       "order": 4,
-      "rank": 177
+      "rank": 176
     },
     {
       "id": "lit-10-1016-j-mtsust-2024-100928",
@@ -5262,10 +5237,10 @@
       ],
       "keywords": [],
       "source": "Crossref REST API",
-      "retrievedAt": "2026-12-19",
+      "retrievedAt": "2026-12-21",
       "query": "radiative cooling cooling power measurement standard",
       "order": 8,
-      "rank": 178
+      "rank": 177
     },
     {
       "id": "lit-10-1038-d44151-024-00072-0",
@@ -5287,10 +5262,10 @@
       ],
       "keywords": [],
       "source": "Crossref REST API",
-      "retrievedAt": "2026-12-19",
+      "retrievedAt": "2026-12-21",
       "query": "tungsten bronze nanoparticle solar control film",
       "order": 2,
-      "rank": 179
+      "rank": 178
     },
     {
       "id": "lit-10-1115-1-4066497",
@@ -5316,10 +5291,10 @@
       ],
       "keywords": [],
       "source": "Crossref REST API",
-      "retrievedAt": "2026-12-19",
+      "retrievedAt": "2026-12-21",
       "query": "radiative cooling barium sulfate particle solar reflectance",
       "order": 8,
-      "rank": 180
+      "rank": 179
     },
     {
       "id": "lit-10-4028-p-x163qd",
@@ -5343,10 +5318,10 @@
       ],
       "keywords": [],
       "source": "Crossref REST API",
-      "retrievedAt": "2026-12-19",
+      "retrievedAt": "2026-12-21",
       "query": "radiative cooling building energy saving simulation",
       "order": 11,
-      "rank": 181
+      "rank": 180
     },
     {
       "id": "lit-10-36463-idw-2024-1384",
@@ -5368,10 +5343,10 @@
       ],
       "keywords": [],
       "source": "Crossref REST API",
-      "retrievedAt": "2026-12-19",
+      "retrievedAt": "2026-12-21",
       "query": "radiative cooling film roll-to-roll fabrication",
       "order": 15,
-      "rank": 182
+      "rank": 181
     },
     {
       "id": "lit-10-1061-ciegag-0001746",
@@ -5394,10 +5369,10 @@
       ],
       "keywords": [],
       "source": "Crossref REST API",
-      "retrievedAt": "2026-12-19",
+      "retrievedAt": "2026-12-21",
       "query": "radiative cooling cooling power measurement standard",
       "order": 1,
-      "rank": 183
+      "rank": 182
     },
     {
       "id": "lit-10-23880-oaja-16000121",
@@ -5419,10 +5394,10 @@
       ],
       "keywords": [],
       "source": "Crossref REST API",
-      "retrievedAt": "2026-12-19",
+      "retrievedAt": "2026-12-21",
       "query": "radiative cooling cooling power measurement standard",
       "order": 18,
-      "rank": 184
+      "rank": 183
     },
     {
       "id": "lit-10-1002-adfm-202300794",
@@ -5449,10 +5424,10 @@
       ],
       "keywords": [],
       "source": "Crossref REST API",
-      "retrievedAt": "2026-12-19",
+      "retrievedAt": "2026-12-21",
       "query": "subambient daytime radiative cooling emitter design",
       "order": 15,
-      "rank": 185
+      "rank": 184
     },
     {
       "id": "lit-10-1016-j-cej-2022-139518",
@@ -5479,10 +5454,10 @@
       ],
       "keywords": [],
       "source": "Crossref REST API",
-      "retrievedAt": "2026-12-19",
+      "retrievedAt": "2026-12-21",
       "query": "subambient daytime radiative cooling emitter design",
       "order": 16,
-      "rank": 186
+      "rank": 185
     },
     {
       "id": "lit-10-1016-j-nantod-2023-101897",
@@ -5507,10 +5482,10 @@
       ],
       "keywords": [],
       "source": "Crossref REST API",
-      "retrievedAt": "2026-12-19",
+      "retrievedAt": "2026-12-21",
       "query": "radiative cooling personal thermal management textile",
       "order": 12,
-      "rank": 187
+      "rank": 186
     },
     {
       "id": "lit-10-1021-acsami-3c00252",
@@ -5526,7 +5501,7 @@
       "year": 2023,
       "doi": "10.1021/acsami.3c00252",
       "url": "https://doi.org/10.1021/acsami.3c00252",
-      "citations": 129,
+      "citations": 130,
       "abstract": "",
       "board": "rc",
       "subs": [
@@ -5534,10 +5509,10 @@
       ],
       "keywords": [],
       "source": "Crossref REST API",
-      "retrievedAt": "2026-12-19",
+      "retrievedAt": "2026-12-21",
       "query": "radiative cooling personal thermal management textile",
-      "order": 21,
-      "rank": 188
+      "order": 18,
+      "rank": 187
     },
     {
       "id": "lit-10-1002-smll-202206145",
@@ -5560,10 +5535,10 @@
       ],
       "keywords": [],
       "source": "Crossref REST API",
-      "retrievedAt": "2026-12-19",
+      "retrievedAt": "2026-12-21",
       "query": "passive daytime radiative cooling coating",
       "order": 8,
-      "rank": 189
+      "rank": 188
     },
     {
       "id": "lit-10-1186-s43593-023-00053-3",
@@ -5590,10 +5565,10 @@
       ],
       "keywords": [],
       "source": "Crossref REST API",
-      "retrievedAt": "2026-12-19",
+      "retrievedAt": "2026-12-21",
       "query": "radiative cooling film roll-to-roll fabrication",
       "order": 3,
-      "rank": 190
+      "rank": 189
     },
     {
       "id": "lit-10-1021-acsphotonics-3c00494",
@@ -5619,10 +5594,10 @@
       ],
       "keywords": [],
       "source": "Crossref REST API",
-      "retrievedAt": "2026-12-19",
+      "retrievedAt": "2026-12-21",
       "query": "radiative cooling porous polymer film",
       "order": 18,
-      "rank": 191
+      "rank": 190
     },
     {
       "id": "lit-10-1002-smll-202206149",
@@ -5649,10 +5624,10 @@
       ],
       "keywords": [],
       "source": "Crossref REST API",
-      "retrievedAt": "2026-12-19",
+      "retrievedAt": "2026-12-21",
       "query": "radiative cooling personal thermal management textile",
       "order": 1,
-      "rank": 192
+      "rank": 191
     },
     {
       "id": "lit-10-1016-j-mtener-2023-101302",
@@ -5677,10 +5652,10 @@
       ],
       "keywords": [],
       "source": "Crossref REST API",
-      "retrievedAt": "2026-12-19",
+      "retrievedAt": "2026-12-21",
       "query": "colored radiative cooling coating optical design",
       "order": 21,
-      "rank": 193
+      "rank": 192
     },
     {
       "id": "lit-10-3390-nano13030467",
@@ -5706,10 +5681,10 @@
       ],
       "keywords": [],
       "source": "Crossref REST API",
-      "retrievedAt": "2026-12-19",
+      "retrievedAt": "2026-12-21",
       "query": "passive daytime radiative cooling coating",
       "order": 14,
-      "rank": 194
+      "rank": 193
     },
     {
       "id": "lit-10-1016-j-solener-2023-05-011",
@@ -5737,10 +5712,10 @@
       ],
       "keywords": [],
       "source": "Crossref REST API",
-      "retrievedAt": "2026-12-19",
+      "retrievedAt": "2026-12-21",
       "query": "radiative cooling barium sulfate particle solar reflectance",
       "order": 15,
-      "rank": 195
+      "rank": 194
     },
     {
       "id": "lit-10-1021-acsami-3c10772",
@@ -5767,10 +5742,10 @@
       ],
       "keywords": [],
       "source": "Crossref REST API",
-      "retrievedAt": "2026-12-19",
+      "retrievedAt": "2026-12-21",
       "query": "subambient daytime radiative cooling emitter design",
       "order": 12,
-      "rank": 196
+      "rank": 195
     },
     {
       "id": "lit-10-1515-nanoph-2023-0511",
@@ -5800,10 +5775,10 @@
       ],
       "keywords": [],
       "source": "Crossref REST API",
-      "retrievedAt": "2026-12-19",
+      "retrievedAt": "2026-12-21",
       "query": "passive daytime radiative cooling coating",
       "order": 4,
-      "rank": 197
+      "rank": 196
     },
     {
       "id": "lit-10-1016-j-solener-2023-03-018",
@@ -5829,10 +5804,10 @@
       ],
       "keywords": [],
       "source": "Crossref REST API",
-      "retrievedAt": "2026-12-19",
+      "retrievedAt": "2026-12-21",
       "query": "radiative cooling slurry scalable manufacturing",
       "order": 17,
-      "rank": 198
+      "rank": 197
     },
     {
       "id": "lit-10-26599-nre-2023-9120060",
@@ -5860,10 +5835,10 @@
       ],
       "keywords": [],
       "source": "Crossref REST API",
-      "retrievedAt": "2026-12-19",
+      "retrievedAt": "2026-12-21",
       "query": "radiative cooling cooling power measurement standard",
       "order": 2,
-      "rank": 199
+      "rank": 198
     },
     {
       "id": "lit-10-1088-0256-307x-40-7-077801",
@@ -5887,10 +5862,10 @@
       ],
       "keywords": [],
       "source": "Crossref REST API",
-      "retrievedAt": "2026-12-19",
+      "retrievedAt": "2026-12-21",
       "query": "subambient daytime radiative cooling emitter design",
       "order": 17,
-      "rank": 200
+      "rank": 199
     },
     {
       "id": "lit-10-3390-horticulturae9080889",
@@ -5917,10 +5892,10 @@
       ],
       "keywords": [],
       "source": "Crossref REST API",
-      "retrievedAt": "2026-12-19",
+      "retrievedAt": "2026-12-21",
       "query": "near-infrared shielding window film visible transmittance haze",
       "order": 20,
-      "rank": 201
+      "rank": 200
     },
     {
       "id": "lit-10-1016-j-ceramint-2023-03-268",
@@ -5947,10 +5922,10 @@
       ],
       "keywords": [],
       "source": "Crossref REST API",
-      "retrievedAt": "2026-12-19",
+      "retrievedAt": "2026-12-21",
       "query": "cesium tungsten bronze near-infrared shielding",
       "order": 1,
-      "rank": 202
+      "rank": 201
     },
     {
       "id": "lit-10-1016-j-jallcom-2023-169119",
@@ -5978,10 +5953,10 @@
       ],
       "keywords": [],
       "source": "Crossref REST API",
-      "retrievedAt": "2026-12-19",
+      "retrievedAt": "2026-12-21",
       "query": "CsxWO3 transparent thermal insulation coating",
-      "order": 5,
-      "rank": 203
+      "order": 4,
+      "rank": 202
     },
     {
       "id": "lit-10-1016-j-enbuild-2023-112909",
@@ -6008,10 +5983,10 @@
       ],
       "keywords": [],
       "source": "Crossref REST API",
-      "retrievedAt": "2026-12-19",
+      "retrievedAt": "2026-12-21",
       "query": "radiative cooling slurry scalable manufacturing",
       "order": 1,
-      "rank": 204
+      "rank": 203
     },
     {
       "id": "lit-10-1016-j-solmat-2022-112074",
@@ -6038,10 +6013,10 @@
       ],
       "keywords": [],
       "source": "Crossref REST API",
-      "retrievedAt": "2026-12-19",
+      "retrievedAt": "2026-12-21",
       "query": "transparent heat insulation coating glass energy saving",
       "order": 13,
-      "rank": 205
+      "rank": 204
     },
     {
       "id": "lit-10-1016-j-energy-2023-129437",
@@ -6069,10 +6044,10 @@
       ],
       "keywords": [],
       "source": "Crossref REST API",
-      "retrievedAt": "2026-12-19",
+      "retrievedAt": "2026-12-21",
       "query": "near-infrared shielding window film visible transmittance haze",
       "order": 14,
-      "rank": 206
+      "rank": 205
     },
     {
       "id": "lit-10-1016-j-solener-2023-111983",
@@ -6097,10 +6072,10 @@
       ],
       "keywords": [],
       "source": "Crossref REST API",
-      "retrievedAt": "2026-12-19",
+      "retrievedAt": "2026-12-21",
       "query": "radiative cooling porous polymer film",
       "order": 10,
-      "rank": 207
+      "rank": 206
     },
     {
       "id": "lit-10-1016-j-solener-2023-04-046",
@@ -6126,10 +6101,10 @@
       ],
       "keywords": [],
       "source": "Crossref REST API",
-      "retrievedAt": "2026-12-19",
+      "retrievedAt": "2026-12-21",
       "query": "tungsten bronze nanoparticle solar control film",
       "order": 9,
-      "rank": 208
+      "rank": 207
     },
     {
       "id": "lit-10-1016-j-enbuild-2023-113578",
@@ -6154,10 +6129,10 @@
       ],
       "keywords": [],
       "source": "Crossref REST API",
-      "retrievedAt": "2026-12-19",
+      "retrievedAt": "2026-12-21",
       "query": "silica microsphere radiative cooling paint",
       "order": 13,
-      "rank": 209
+      "rank": 208
     },
     {
       "id": "lit-10-3390-polym15193876",
@@ -6182,10 +6157,10 @@
       ],
       "keywords": [],
       "source": "Crossref REST API",
-      "retrievedAt": "2026-12-19",
+      "retrievedAt": "2026-12-21",
       "query": "radiative cooling porous polymer film",
       "order": 17,
-      "rank": 210
+      "rank": 209
     },
     {
       "id": "lit-10-1016-j-conbuildmat-2022-130023",
@@ -6213,10 +6188,10 @@
       ],
       "keywords": [],
       "source": "Crossref REST API",
-      "retrievedAt": "2026-12-19",
+      "retrievedAt": "2026-12-21",
       "query": "transparent heat insulation coating glass energy saving",
       "order": 12,
-      "rank": 211
+      "rank": 210
     },
     {
       "id": "lit-10-1016-j-jallcom-2023-169164",
@@ -6243,10 +6218,10 @@
       ],
       "keywords": [],
       "source": "Crossref REST API",
-      "retrievedAt": "2026-12-19",
+      "retrievedAt": "2026-12-21",
       "query": "cesium tungsten bronze CsxWO3 nanoparticle",
       "order": 5,
-      "rank": 212
+      "rank": 211
     },
     {
       "id": "lit-10-1038-s41377-023-01317-w",
@@ -6268,10 +6243,10 @@
       ],
       "keywords": [],
       "source": "Crossref REST API",
-      "retrievedAt": "2026-12-19",
+      "retrievedAt": "2026-12-21",
       "query": "radiative cooling film roll-to-roll fabrication",
       "order": 0,
-      "rank": 213
+      "rank": 212
     },
     {
       "id": "lit-10-1039-d3va00161j",
@@ -6299,9 +6274,40 @@
       ],
       "keywords": [],
       "source": "Crossref REST API",
-      "retrievedAt": "2026-12-19",
+      "retrievedAt": "2026-12-21",
       "query": "radiative cooling barium sulfate particle solar reflectance",
       "order": 9,
+      "rank": 213
+    },
+    {
+      "id": "lit-10-1021-acsanm-3c03378",
+      "title": "Silica/Cesium Tungsten Bronze Composite Nanospheres with Synergistically Enhanced Thermal Insulation Properties for Transparent Coatings",
+      "authors": [
+        "Xiang Cheng",
+        "Chenguang Huang",
+        "Yinping Wu",
+        "Jiuwu Wang",
+        "Yue Situ",
+        "Hong Huang"
+      ],
+      "authorCount": 6,
+      "journal": "ACS Applied Nano Materials",
+      "publisher": "American Chemical Society (ACS)",
+      "year": 2023,
+      "doi": "10.1021/acsanm.3c03378",
+      "url": "https://doi.org/10.1021/acsanm.3c03378",
+      "citations": 9,
+      "abstract": "",
+      "board": "dc",
+      "subs": [
+        "dc-1",
+        "dc-3"
+      ],
+      "keywords": [],
+      "source": "Crossref REST API",
+      "retrievedAt": "2026-12-21",
+      "query": "cesium tungsten bronze CsxWO3 nanoparticle",
+      "order": 21,
       "rank": 214
     },
     {
@@ -6329,7 +6335,7 @@
       ],
       "keywords": [],
       "source": "Crossref REST API",
-      "retrievedAt": "2026-12-19",
+      "retrievedAt": "2026-12-21",
       "query": "tungsten bronze electrochromic near infrared absorption",
       "order": 12,
       "rank": 215
@@ -6360,7 +6366,7 @@
       ],
       "keywords": [],
       "source": "Crossref REST API",
-      "retrievedAt": "2026-12-19",
+      "retrievedAt": "2026-12-21",
       "query": "radiative cooling film roll-to-roll fabrication",
       "order": 4,
       "rank": 216
@@ -6389,7 +6395,7 @@
       ],
       "keywords": [],
       "source": "Crossref REST API",
-      "retrievedAt": "2026-12-19",
+      "retrievedAt": "2026-12-21",
       "query": "tungsten bronze electrochromic near infrared absorption",
       "order": 1,
       "rank": 217
@@ -6418,7 +6424,7 @@
       ],
       "keywords": [],
       "source": "Crossref REST API",
-      "retrievedAt": "2026-12-19",
+      "retrievedAt": "2026-12-21",
       "query": "nanoparticle dispersion coating durability weathering",
       "order": 2,
       "rank": 218
@@ -6449,7 +6455,7 @@
       ],
       "keywords": [],
       "source": "Crossref REST API",
-      "retrievedAt": "2026-12-19",
+      "retrievedAt": "2026-12-21",
       "query": "radiative cooling film roll-to-roll fabrication",
       "order": 1,
       "rank": 219
@@ -6479,7 +6485,7 @@
       ],
       "keywords": [],
       "source": "Crossref REST API",
-      "retrievedAt": "2026-12-19",
+      "retrievedAt": "2026-12-21",
       "query": "CsxWO3 transparent thermal insulation coating",
       "order": 6,
       "rank": 220
@@ -6505,7 +6511,7 @@
       ],
       "keywords": [],
       "source": "Crossref REST API",
-      "retrievedAt": "2026-12-19",
+      "retrievedAt": "2026-12-21",
       "query": "nanoparticle dispersion coating durability weathering",
       "order": 17,
       "rank": 221
@@ -6534,7 +6540,7 @@
       ],
       "keywords": [],
       "source": "Crossref REST API",
-      "retrievedAt": "2026-12-19",
+      "retrievedAt": "2026-12-21",
       "query": "radiative cooling film roll-to-roll fabrication",
       "order": 10,
       "rank": 222
@@ -6562,7 +6568,7 @@
       ],
       "keywords": [],
       "source": "Crossref REST API",
-      "retrievedAt": "2026-12-19",
+      "retrievedAt": "2026-12-21",
       "query": "silica microsphere radiative cooling paint",
       "order": 2,
       "rank": 223
@@ -6592,7 +6598,7 @@
       ],
       "keywords": [],
       "source": "Crossref REST API",
-      "retrievedAt": "2026-12-19",
+      "retrievedAt": "2026-12-21",
       "query": "subambient daytime radiative cooling emitter design",
       "order": 0,
       "rank": 224
@@ -6622,7 +6628,7 @@
       ],
       "keywords": [],
       "source": "Crossref REST API",
-      "retrievedAt": "2026-12-19",
+      "retrievedAt": "2026-12-21",
       "query": "passive daytime radiative cooling coating",
       "order": 21,
       "rank": 225
@@ -6650,7 +6656,7 @@
       ],
       "keywords": [],
       "source": "Crossref REST API",
-      "retrievedAt": "2026-12-19",
+      "retrievedAt": "2026-12-21",
       "query": "radiative cooling personal thermal management textile",
       "order": 19,
       "rank": 226
@@ -6680,9 +6686,9 @@
       ],
       "keywords": [],
       "source": "Crossref REST API",
-      "retrievedAt": "2026-12-19",
+      "retrievedAt": "2026-12-21",
       "query": "passive daytime radiative cooling coating",
-      "order": 19,
+      "order": 20,
       "rank": 227
     },
     {
@@ -6708,7 +6714,7 @@
       ],
       "keywords": [],
       "source": "Crossref REST API",
-      "retrievedAt": "2026-12-19",
+      "retrievedAt": "2026-12-21",
       "query": "radiative cooling cooling power measurement standard",
       "order": 3,
       "rank": 228
@@ -6739,9 +6745,9 @@
       ],
       "keywords": [],
       "source": "Crossref REST API",
-      "retrievedAt": "2026-12-19",
+      "retrievedAt": "2026-12-21",
       "query": "passive daytime radiative cooling coating",
-      "order": 20,
+      "order": 19,
       "rank": 229
     },
     {
@@ -6769,7 +6775,7 @@
       ],
       "keywords": [],
       "source": "Crossref REST API",
-      "retrievedAt": "2026-12-19",
+      "retrievedAt": "2026-12-21",
       "query": "subambient daytime radiative cooling emitter design",
       "order": 21,
       "rank": 230
@@ -6799,7 +6805,7 @@
       ],
       "keywords": [],
       "source": "Crossref REST API",
-      "retrievedAt": "2026-12-19",
+      "retrievedAt": "2026-12-21",
       "query": "silica microsphere radiative cooling paint",
       "order": 18,
       "rank": 231
@@ -6829,7 +6835,7 @@
       ],
       "keywords": [],
       "source": "Crossref REST API",
-      "retrievedAt": "2026-12-19",
+      "retrievedAt": "2026-12-21",
       "query": "radiative cooling barium sulfate particle solar reflectance",
       "order": 5,
       "rank": 232
@@ -6857,7 +6863,7 @@
       ],
       "keywords": [],
       "source": "Crossref REST API",
-      "retrievedAt": "2026-12-19",
+      "retrievedAt": "2026-12-21",
       "query": "radiative cooling slurry scalable manufacturing",
       "order": 19,
       "rank": 233
@@ -6887,7 +6893,7 @@
       ],
       "keywords": [],
       "source": "Crossref REST API",
-      "retrievedAt": "2026-12-19",
+      "retrievedAt": "2026-12-21",
       "query": "transparent heat insulation coating glass energy saving",
       "order": 16,
       "rank": 234
@@ -6916,7 +6922,7 @@
       ],
       "keywords": [],
       "source": "Crossref REST API",
-      "retrievedAt": "2026-12-19",
+      "retrievedAt": "2026-12-21",
       "query": "cesium tungsten bronze near-infrared shielding",
       "order": 16,
       "rank": 235
@@ -6946,7 +6952,7 @@
       ],
       "keywords": [],
       "source": "Crossref REST API",
-      "retrievedAt": "2026-12-19",
+      "retrievedAt": "2026-12-21",
       "query": "colored radiative cooling coating optical design",
       "order": 15,
       "rank": 236
@@ -6973,7 +6979,7 @@
       ],
       "keywords": [],
       "source": "Crossref REST API",
-      "retrievedAt": "2026-12-19",
+      "retrievedAt": "2026-12-21",
       "query": "radiative cooling slurry scalable manufacturing",
       "order": 14,
       "rank": 237
@@ -7001,7 +7007,7 @@
       ],
       "keywords": [],
       "source": "Crossref REST API",
-      "retrievedAt": "2026-12-19",
+      "retrievedAt": "2026-12-21",
       "query": "silica microsphere radiative cooling paint",
       "order": 21,
       "rank": 238
@@ -7031,9 +7037,9 @@
       ],
       "keywords": [],
       "source": "Crossref REST API",
-      "retrievedAt": "2026-12-19",
+      "retrievedAt": "2026-12-21",
       "query": "subambient daytime radiative cooling emitter design",
-      "order": 10,
+      "order": 7,
       "rank": 239
     },
     {
@@ -7061,7 +7067,7 @@
       ],
       "keywords": [],
       "source": "Crossref REST API",
-      "retrievedAt": "2026-12-19",
+      "retrievedAt": "2026-12-21",
       "query": "radiative cooling porous polymer film",
       "order": 21,
       "rank": 240
@@ -7091,7 +7097,7 @@
       ],
       "keywords": [],
       "source": "Crossref REST API",
-      "retrievedAt": "2026-12-19",
+      "retrievedAt": "2026-12-21",
       "query": "radiative cooling porous polymer film",
       "order": 20,
       "rank": 241
@@ -7119,9 +7125,9 @@
       ],
       "keywords": [],
       "source": "Crossref REST API",
-      "retrievedAt": "2026-12-19",
+      "retrievedAt": "2026-12-21",
       "query": "radiative cooling cooling power measurement standard",
-      "order": 7,
+      "order": 6,
       "rank": 242
     },
     {
@@ -7146,7 +7152,7 @@
       ],
       "keywords": [],
       "source": "Crossref REST API",
-      "retrievedAt": "2026-12-19",
+      "retrievedAt": "2026-12-21",
       "query": "subambient daytime radiative cooling emitter design",
       "order": 5,
       "rank": 243
@@ -7177,7 +7183,7 @@
       ],
       "keywords": [],
       "source": "Crossref REST API",
-      "retrievedAt": "2026-12-19",
+      "retrievedAt": "2026-12-21",
       "query": "tungsten bronze nanoparticle solar control film",
       "order": 17,
       "rank": 244
@@ -7206,7 +7212,7 @@
       ],
       "keywords": [],
       "source": "Crossref REST API",
-      "retrievedAt": "2026-12-19",
+      "retrievedAt": "2026-12-21",
       "query": "silica microsphere radiative cooling paint",
       "order": 10,
       "rank": 245
@@ -7236,9 +7242,9 @@
       ],
       "keywords": [],
       "source": "Crossref REST API",
-      "retrievedAt": "2026-12-19",
+      "retrievedAt": "2026-12-21",
       "query": "radiative cooling slurry scalable manufacturing",
-      "order": 11,
+      "order": 8,
       "rank": 246
     },
     {
@@ -7263,7 +7269,7 @@
       ],
       "keywords": [],
       "source": "Crossref REST API",
-      "retrievedAt": "2026-12-19",
+      "retrievedAt": "2026-12-21",
       "query": "radiative cooling building energy saving simulation",
       "order": 5,
       "rank": 247
@@ -7291,7 +7297,7 @@
       ],
       "keywords": [],
       "source": "Crossref REST API",
-      "retrievedAt": "2026-12-19",
+      "retrievedAt": "2026-12-21",
       "query": "cesium tungsten bronze near-infrared shielding",
       "order": 8,
       "rank": 248
@@ -7321,9 +7327,9 @@
       ],
       "keywords": [],
       "source": "Crossref REST API",
-      "retrievedAt": "2026-12-19",
+      "retrievedAt": "2026-12-21",
       "query": "cesium tungsten bronze CsxWO3 nanoparticle",
-      "order": 17,
+      "order": 18,
       "rank": 249
     },
     {
@@ -7352,7 +7358,7 @@
       ],
       "keywords": [],
       "source": "Crossref REST API",
-      "retrievedAt": "2026-12-19",
+      "retrievedAt": "2026-12-21",
       "query": "tungsten bronze nanoparticle solar control film",
       "order": 16,
       "rank": 250
@@ -7382,7 +7388,7 @@
       ],
       "keywords": [],
       "source": "Crossref REST API",
-      "retrievedAt": "2026-12-19",
+      "retrievedAt": "2026-12-21",
       "query": "nanoparticle dispersion coating durability weathering",
       "order": 5,
       "rank": 251
@@ -7413,7 +7419,7 @@
       ],
       "keywords": [],
       "source": "Crossref REST API",
-      "retrievedAt": "2026-12-19",
+      "retrievedAt": "2026-12-21",
       "query": "radiative cooling porous polymer film",
       "order": 15,
       "rank": 252
@@ -7441,7 +7447,7 @@
       ],
       "keywords": [],
       "source": "Crossref REST API",
-      "retrievedAt": "2026-12-19",
+      "retrievedAt": "2026-12-21",
       "query": "radiative cooling building energy saving simulation",
       "order": 17,
       "rank": 253
@@ -7469,7 +7475,7 @@
       ],
       "keywords": [],
       "source": "Crossref REST API",
-      "retrievedAt": "2026-12-19",
+      "retrievedAt": "2026-12-21",
       "query": "radiative cooling personal thermal management textile",
       "order": 5,
       "rank": 254
@@ -7499,7 +7505,7 @@
       ],
       "keywords": [],
       "source": "Crossref REST API",
-      "retrievedAt": "2026-12-19",
+      "retrievedAt": "2026-12-21",
       "query": "radiative cooling porous polymer film",
       "order": 3,
       "rank": 255
@@ -7528,7 +7534,7 @@
       ],
       "keywords": [],
       "source": "Crossref REST API",
-      "retrievedAt": "2026-12-19",
+      "retrievedAt": "2026-12-21",
       "query": "near-infrared shielding window film visible transmittance haze",
       "order": 21,
       "rank": 256
@@ -7556,7 +7562,7 @@
       ],
       "keywords": [],
       "source": "Crossref REST API",
-      "retrievedAt": "2026-12-19",
+      "retrievedAt": "2026-12-21",
       "query": "radiative cooling ceramic hollow microsphere composite",
       "order": 16,
       "rank": 257
@@ -7582,7 +7588,7 @@
       ],
       "keywords": [],
       "source": "Crossref REST API",
-      "retrievedAt": "2026-12-19",
+      "retrievedAt": "2026-12-21",
       "query": "radiative cooling film roll-to-roll fabrication",
       "order": 8,
       "rank": 258
@@ -7612,7 +7618,7 @@
       ],
       "keywords": [],
       "source": "Crossref REST API",
-      "retrievedAt": "2026-12-19",
+      "retrievedAt": "2026-12-21",
       "query": "radiative cooling building energy saving simulation",
       "order": 14,
       "rank": 259
@@ -7638,7 +7644,7 @@
       ],
       "keywords": [],
       "source": "Crossref REST API",
-      "retrievedAt": "2026-12-19",
+      "retrievedAt": "2026-12-21",
       "query": "radiative cooling ceramic hollow microsphere composite",
       "order": 7,
       "rank": 260
@@ -7669,7 +7675,7 @@
       ],
       "keywords": [],
       "source": "Crossref REST API",
-      "retrievedAt": "2026-12-19",
+      "retrievedAt": "2026-12-21",
       "query": "transparent heat insulation coating glass energy saving",
       "order": 7,
       "rank": 261
@@ -7699,7 +7705,7 @@
       ],
       "keywords": [],
       "source": "Crossref REST API",
-      "retrievedAt": "2026-12-19",
+      "retrievedAt": "2026-12-21",
       "query": "near-infrared shielding window film visible transmittance haze",
       "order": 4,
       "rank": 262
@@ -7724,7 +7730,7 @@
       ],
       "keywords": [],
       "source": "Crossref REST API",
-      "retrievedAt": "2026-12-19",
+      "retrievedAt": "2026-12-21",
       "query": "transparent heat insulation coating glass energy saving",
       "order": 11,
       "rank": 263
@@ -7749,7 +7755,7 @@
       ],
       "keywords": [],
       "source": "Crossref REST API",
-      "retrievedAt": "2026-12-19",
+      "retrievedAt": "2026-12-21",
       "query": "transparent heat insulation coating glass energy saving",
       "order": 14,
       "rank": 264
@@ -7775,7 +7781,7 @@
       ],
       "keywords": [],
       "source": "Crossref REST API",
-      "retrievedAt": "2026-12-19",
+      "retrievedAt": "2026-12-21",
       "query": "transparent heat insulation coating glass energy saving",
       "order": 21,
       "rank": 265
@@ -7800,7 +7806,7 @@
       ],
       "keywords": [],
       "source": "Crossref REST API",
-      "retrievedAt": "2026-12-19",
+      "retrievedAt": "2026-12-21",
       "query": "transparent thermal insulation glazing laminated glass",
       "order": 6,
       "rank": 266
@@ -7823,7 +7829,7 @@
       ],
       "keywords": [],
       "source": "Crossref REST API",
-      "retrievedAt": "2026-12-19",
+      "retrievedAt": "2026-12-21",
       "query": "radiative cooling film roll-to-roll fabrication",
       "order": 13,
       "rank": 267
@@ -7854,7 +7860,7 @@
       ],
       "keywords": [],
       "source": "Crossref REST API",
-      "retrievedAt": "2026-12-19",
+      "retrievedAt": "2026-12-21",
       "query": "radiative cooling slurry scalable manufacturing",
       "order": 7,
       "rank": 268
@@ -7883,9 +7889,9 @@
       ],
       "keywords": [],
       "source": "Crossref REST API",
-      "retrievedAt": "2026-12-19",
+      "retrievedAt": "2026-12-21",
       "query": "subambient daytime radiative cooling emitter design",
-      "order": 20,
+      "order": 19,
       "rank": 269
     },
     {
@@ -7913,7 +7919,7 @@
       ],
       "keywords": [],
       "source": "Crossref REST API",
-      "retrievedAt": "2026-12-19",
+      "retrievedAt": "2026-12-21",
       "query": "radiative cooling porous polymer film",
       "order": 5,
       "rank": 270
@@ -7944,7 +7950,7 @@
       ],
       "keywords": [],
       "source": "Crossref REST API",
-      "retrievedAt": "2026-12-19",
+      "retrievedAt": "2026-12-21",
       "query": "passive daytime radiative cooling coating",
       "order": 16,
       "rank": 271
@@ -7970,7 +7976,7 @@
       ],
       "keywords": [],
       "source": "Crossref REST API",
-      "retrievedAt": "2026-12-19",
+      "retrievedAt": "2026-12-21",
       "query": "radiative cooling personal thermal management textile",
       "order": 3,
       "rank": 272
@@ -8000,7 +8006,7 @@
       ],
       "keywords": [],
       "source": "Crossref REST API",
-      "retrievedAt": "2026-12-19",
+      "retrievedAt": "2026-12-21",
       "query": "radiative cooling cooling power measurement standard",
       "order": 16,
       "rank": 273
@@ -8028,7 +8034,7 @@
       ],
       "keywords": [],
       "source": "Crossref REST API",
-      "retrievedAt": "2026-12-19",
+      "retrievedAt": "2026-12-21",
       "query": "silica microsphere radiative cooling paint",
       "order": 11,
       "rank": 274
@@ -8058,7 +8064,7 @@
       ],
       "keywords": [],
       "source": "Crossref REST API",
-      "retrievedAt": "2026-12-19",
+      "retrievedAt": "2026-12-21",
       "query": "radiative cooling porous polymer film",
       "order": 6,
       "rank": 275
@@ -8085,7 +8091,7 @@
       ],
       "keywords": [],
       "source": "Crossref REST API",
-      "retrievedAt": "2026-12-19",
+      "retrievedAt": "2026-12-21",
       "query": "radiative cooling barium sulfate particle solar reflectance",
       "order": 11,
       "rank": 276
@@ -8111,7 +8117,7 @@
       ],
       "keywords": [],
       "source": "Crossref REST API",
-      "retrievedAt": "2026-12-19",
+      "retrievedAt": "2026-12-21",
       "query": "radiative cooling building energy saving simulation",
       "order": 6,
       "rank": 277
@@ -8139,7 +8145,7 @@
       ],
       "keywords": [],
       "source": "Crossref REST API",
-      "retrievedAt": "2026-12-19",
+      "retrievedAt": "2026-12-21",
       "query": "radiative cooling porous polymer film",
       "order": 12,
       "rank": 278
@@ -8169,7 +8175,7 @@
       ],
       "keywords": [],
       "source": "Crossref REST API",
-      "retrievedAt": "2026-12-19",
+      "retrievedAt": "2026-12-21",
       "query": "radiative cooling ceramic hollow microsphere composite",
       "order": 19,
       "rank": 279
@@ -8195,7 +8201,7 @@
       ],
       "keywords": [],
       "source": "Crossref REST API",
-      "retrievedAt": "2026-12-19",
+      "retrievedAt": "2026-12-21",
       "query": "radiative cooling barium sulfate particle solar reflectance",
       "order": 20,
       "rank": 280
@@ -8226,9 +8232,9 @@
       ],
       "keywords": [],
       "source": "Crossref REST API",
-      "retrievedAt": "2026-12-19",
+      "retrievedAt": "2026-12-21",
       "query": "CsxWO3 transparent thermal insulation coating",
-      "order": 4,
+      "order": 5,
       "rank": 281
     },
     {
@@ -8253,7 +8259,7 @@
       ],
       "keywords": [],
       "source": "Crossref REST API",
-      "retrievedAt": "2026-12-19",
+      "retrievedAt": "2026-12-21",
       "query": "radiative cooling cooling power measurement standard",
       "order": 13,
       "rank": 282
@@ -8279,7 +8285,7 @@
       ],
       "keywords": [],
       "source": "Crossref REST API",
-      "retrievedAt": "2026-12-19",
+      "retrievedAt": "2026-12-21",
       "query": "transparent heat insulation coating glass energy saving",
       "order": 19,
       "rank": 283
@@ -8309,7 +8315,7 @@
       ],
       "keywords": [],
       "source": "Crossref REST API",
-      "retrievedAt": "2026-12-19",
+      "retrievedAt": "2026-12-21",
       "query": "passive daytime radiative cooling coating",
       "order": 0,
       "rank": 284
@@ -8339,7 +8345,7 @@
       ],
       "keywords": [],
       "source": "Crossref REST API",
-      "retrievedAt": "2026-12-19",
+      "retrievedAt": "2026-12-21",
       "query": "radiative cooling building energy saving simulation",
       "order": 3,
       "rank": 285
@@ -8369,7 +8375,7 @@
       ],
       "keywords": [],
       "source": "Crossref REST API",
-      "retrievedAt": "2026-12-19",
+      "retrievedAt": "2026-12-21",
       "query": "cesium tungsten bronze near-infrared shielding",
       "order": 14,
       "rank": 286
@@ -8396,7 +8402,7 @@
       ],
       "keywords": [],
       "source": "Crossref REST API",
-      "retrievedAt": "2026-12-19",
+      "retrievedAt": "2026-12-21",
       "query": "radiative cooling slurry scalable manufacturing",
       "order": 3,
       "rank": 287
@@ -8425,7 +8431,7 @@
       ],
       "keywords": [],
       "source": "Crossref REST API",
-      "retrievedAt": "2026-12-19",
+      "retrievedAt": "2026-12-21",
       "query": "colored radiative cooling coating optical design",
       "order": 0,
       "rank": 288
@@ -8456,7 +8462,7 @@
       ],
       "keywords": [],
       "source": "Crossref REST API",
-      "retrievedAt": "2026-12-19",
+      "retrievedAt": "2026-12-21",
       "query": "cesium tungsten bronze near-infrared shielding",
       "order": 6,
       "rank": 289
@@ -8486,7 +8492,7 @@
       ],
       "keywords": [],
       "source": "Crossref REST API",
-      "retrievedAt": "2026-12-19",
+      "retrievedAt": "2026-12-21",
       "query": "CsxWO3 transparent thermal insulation coating",
       "order": 7,
       "rank": 290
@@ -8515,9 +8521,9 @@
       ],
       "keywords": [],
       "source": "Crossref REST API",
-      "retrievedAt": "2026-12-19",
+      "retrievedAt": "2026-12-21",
       "query": "subambient daytime radiative cooling emitter design",
-      "order": 7,
+      "order": 8,
       "rank": 291
     },
     {
@@ -8544,7 +8550,7 @@
       ],
       "keywords": [],
       "source": "Crossref REST API",
-      "retrievedAt": "2026-12-19",
+      "retrievedAt": "2026-12-21",
       "query": "subambient daytime radiative cooling emitter design",
       "order": 9,
       "rank": 292
@@ -8572,7 +8578,7 @@
       ],
       "keywords": [],
       "source": "Crossref REST API",
-      "retrievedAt": "2026-12-19",
+      "retrievedAt": "2026-12-21",
       "query": "nanoparticle dispersion coating durability weathering",
       "order": 19,
       "rank": 293
@@ -8599,7 +8605,7 @@
       ],
       "keywords": [],
       "source": "Crossref REST API",
-      "retrievedAt": "2026-12-19",
+      "retrievedAt": "2026-12-21",
       "query": "radiative cooling cooling power measurement standard",
       "order": 0,
       "rank": 294
@@ -8627,7 +8633,7 @@
       ],
       "keywords": [],
       "source": "Crossref REST API",
-      "retrievedAt": "2026-12-19",
+      "retrievedAt": "2026-12-21",
       "query": "cesium tungsten bronze near-infrared shielding",
       "order": 7,
       "rank": 295
@@ -8656,7 +8662,7 @@
       ],
       "keywords": [],
       "source": "Crossref REST API",
-      "retrievedAt": "2026-12-19",
+      "retrievedAt": "2026-12-21",
       "query": "nanoparticle dispersion coating durability weathering",
       "order": 9,
       "rank": 296
@@ -8684,7 +8690,7 @@
       ],
       "keywords": [],
       "source": "Crossref REST API",
-      "retrievedAt": "2026-12-19",
+      "retrievedAt": "2026-12-21",
       "query": "passive daytime radiative cooling coating",
       "order": 15,
       "rank": 297
@@ -8716,7 +8722,7 @@
       ],
       "keywords": [],
       "source": "Crossref REST API",
-      "retrievedAt": "2026-12-19",
+      "retrievedAt": "2026-12-21",
       "query": "radiative cooling ceramic hollow microsphere composite",
       "order": 4,
       "rank": 298
@@ -8744,7 +8750,7 @@
       ],
       "keywords": [],
       "source": "Crossref REST API",
-      "retrievedAt": "2026-12-19",
+      "retrievedAt": "2026-12-21",
       "query": "radiative cooling ceramic hollow microsphere composite",
       "order": 13,
       "rank": 299
@@ -8771,7 +8777,7 @@
       ],
       "keywords": [],
       "source": "Crossref REST API",
-      "retrievedAt": "2026-12-19",
+      "retrievedAt": "2026-12-21",
       "query": "cesium tungsten bronze CsxWO3 nanoparticle",
       "order": 0,
       "rank": 300
@@ -8798,7 +8804,7 @@
       ],
       "keywords": [],
       "source": "Crossref REST API",
-      "retrievedAt": "2026-12-19",
+      "retrievedAt": "2026-12-21",
       "query": "near-infrared shielding window film visible transmittance haze",
       "order": 9,
       "rank": 301
@@ -8827,7 +8833,7 @@
       ],
       "keywords": [],
       "source": "Crossref REST API",
-      "retrievedAt": "2026-12-19",
+      "retrievedAt": "2026-12-21",
       "query": "nanoparticle dispersion coating durability weathering",
       "order": 7,
       "rank": 302
@@ -8851,7 +8857,7 @@
       ],
       "keywords": [],
       "source": "Crossref REST API",
-      "retrievedAt": "2026-12-19",
+      "retrievedAt": "2026-12-21",
       "query": "nanoparticle dispersion coating durability weathering",
       "order": 16,
       "rank": 303
@@ -8880,7 +8886,7 @@
       ],
       "keywords": [],
       "source": "Crossref REST API",
-      "retrievedAt": "2026-12-19",
+      "retrievedAt": "2026-12-21",
       "query": "radiative cooling slurry scalable manufacturing",
       "order": 4,
       "rank": 304
@@ -8907,7 +8913,7 @@
       ],
       "keywords": [],
       "source": "Crossref REST API",
-      "retrievedAt": "2026-12-19",
+      "retrievedAt": "2026-12-21",
       "query": "CsxWO3 transparent thermal insulation coating",
       "order": 13,
       "rank": 305
@@ -8937,7 +8943,7 @@
       ],
       "keywords": [],
       "source": "Crossref REST API",
-      "retrievedAt": "2026-12-19",
+      "retrievedAt": "2026-12-21",
       "query": "radiative cooling building energy saving simulation",
       "order": 21,
       "rank": 306
@@ -8964,7 +8970,7 @@
       ],
       "keywords": [],
       "source": "Crossref REST API",
-      "retrievedAt": "2026-12-19",
+      "retrievedAt": "2026-12-21",
       "query": "radiative cooling building energy saving simulation",
       "order": 18,
       "rank": 307
@@ -8994,7 +9000,7 @@
       ],
       "keywords": [],
       "source": "Crossref REST API",
-      "retrievedAt": "2026-12-19",
+      "retrievedAt": "2026-12-21",
       "query": "transparent thermal insulation glazing laminated glass",
       "order": 1,
       "rank": 308
@@ -9024,7 +9030,7 @@
       ],
       "keywords": [],
       "source": "Crossref REST API",
-      "retrievedAt": "2026-12-19",
+      "retrievedAt": "2026-12-21",
       "query": "radiative cooling barium sulfate particle solar reflectance",
       "order": 21,
       "rank": 309
@@ -9055,7 +9061,7 @@
       ],
       "keywords": [],
       "source": "Crossref REST API",
-      "retrievedAt": "2026-12-19",
+      "retrievedAt": "2026-12-21",
       "query": "radiative cooling cooling power measurement standard",
       "order": 15,
       "rank": 310
@@ -9083,7 +9089,7 @@
       ],
       "keywords": [],
       "source": "Crossref REST API",
-      "retrievedAt": "2026-12-19",
+      "retrievedAt": "2026-12-21",
       "query": "passive daytime radiative cooling coating",
       "order": 1,
       "rank": 311
@@ -9113,7 +9119,7 @@
       ],
       "keywords": [],
       "source": "Crossref REST API",
-      "retrievedAt": "2026-12-19",
+      "retrievedAt": "2026-12-21",
       "query": "tungsten bronze nanoparticle solar control film",
       "order": 14,
       "rank": 312
@@ -9139,7 +9145,7 @@
       ],
       "keywords": [],
       "source": "Crossref REST API",
-      "retrievedAt": "2026-12-19",
+      "retrievedAt": "2026-12-21",
       "query": "radiative cooling barium sulfate particle solar reflectance",
       "order": 19,
       "rank": 313
@@ -9167,7 +9173,7 @@
       ],
       "keywords": [],
       "source": "Crossref REST API",
-      "retrievedAt": "2026-12-19",
+      "retrievedAt": "2026-12-21",
       "query": "colored radiative cooling coating optical design",
       "order": 12,
       "rank": 314
@@ -9193,7 +9199,7 @@
       ],
       "keywords": [],
       "source": "Crossref REST API",
-      "retrievedAt": "2026-12-19",
+      "retrievedAt": "2026-12-21",
       "query": "radiative cooling barium sulfate particle solar reflectance",
       "order": 14,
       "rank": 315
@@ -9222,7 +9228,7 @@
       ],
       "keywords": [],
       "source": "Crossref REST API",
-      "retrievedAt": "2026-12-19",
+      "retrievedAt": "2026-12-21",
       "query": "cesium tungsten bronze CsxWO3 nanoparticle",
       "order": 8,
       "rank": 316
@@ -9249,7 +9255,7 @@
       ],
       "keywords": [],
       "source": "Crossref REST API",
-      "retrievedAt": "2026-12-19",
+      "retrievedAt": "2026-12-21",
       "query": "cesium tungsten bronze CsxWO3 nanoparticle",
       "order": 12,
       "rank": 317
@@ -9275,7 +9281,7 @@
       ],
       "keywords": [],
       "source": "Crossref REST API",
-      "retrievedAt": "2026-12-19",
+      "retrievedAt": "2026-12-21",
       "query": "tungsten bronze nanoparticle solar control film",
       "order": 19,
       "rank": 318
@@ -9305,7 +9311,7 @@
       ],
       "keywords": [],
       "source": "Crossref REST API",
-      "retrievedAt": "2026-12-19",
+      "retrievedAt": "2026-12-21",
       "query": "cesium tungsten bronze near-infrared shielding",
       "order": 2,
       "rank": 319
@@ -9332,7 +9338,7 @@
       ],
       "keywords": [],
       "source": "Crossref REST API",
-      "retrievedAt": "2026-12-19",
+      "retrievedAt": "2026-12-21",
       "query": "near-infrared shielding window film visible transmittance haze",
       "order": 17,
       "rank": 320
@@ -9362,7 +9368,7 @@
       ],
       "keywords": [],
       "source": "Crossref REST API",
-      "retrievedAt": "2026-12-19",
+      "retrievedAt": "2026-12-21",
       "query": "radiative cooling film roll-to-roll fabrication",
       "order": 7,
       "rank": 321
@@ -9389,7 +9395,7 @@
       ],
       "keywords": [],
       "source": "Crossref REST API",
-      "retrievedAt": "2026-12-19",
+      "retrievedAt": "2026-12-21",
       "query": "radiative cooling barium sulfate particle solar reflectance",
       "order": 13,
       "rank": 322
@@ -9417,7 +9423,7 @@
       ],
       "keywords": [],
       "source": "Crossref REST API",
-      "retrievedAt": "2026-12-19",
+      "retrievedAt": "2026-12-21",
       "query": "subambient daytime radiative cooling emitter design",
       "order": 14,
       "rank": 323
@@ -9444,7 +9450,7 @@
       ],
       "keywords": [],
       "source": "Crossref REST API",
-      "retrievedAt": "2026-12-19",
+      "retrievedAt": "2026-12-21",
       "query": "tungsten bronze nanoparticle solar control film",
       "order": 21,
       "rank": 324
@@ -9469,7 +9475,7 @@
       ],
       "keywords": [],
       "source": "Crossref REST API",
-      "retrievedAt": "2026-12-19",
+      "retrievedAt": "2026-12-21",
       "query": "transparent thermal insulation glazing laminated glass",
       "order": 10,
       "rank": 325
@@ -9498,7 +9504,7 @@
       ],
       "keywords": [],
       "source": "Crossref REST API",
-      "retrievedAt": "2026-12-19",
+      "retrievedAt": "2026-12-21",
       "query": "transparent thermal insulation glazing laminated glass",
       "order": 17,
       "rank": 326
@@ -9529,7 +9535,7 @@
       ],
       "keywords": [],
       "source": "Crossref REST API",
-      "retrievedAt": "2026-12-19",
+      "retrievedAt": "2026-12-21",
       "query": "subambient daytime radiative cooling emitter design",
       "order": 2,
       "rank": 327
@@ -9559,7 +9565,7 @@
       ],
       "keywords": [],
       "source": "Crossref REST API",
-      "retrievedAt": "2026-12-19",
+      "retrievedAt": "2026-12-21",
       "query": "transparent thermal insulation glazing laminated glass",
       "order": 15,
       "rank": 328
@@ -9588,39 +9594,10 @@
       ],
       "keywords": [],
       "source": "Crossref REST API",
-      "retrievedAt": "2026-12-19",
+      "retrievedAt": "2026-12-21",
       "query": "radiative cooling building energy saving simulation",
       "order": 8,
       "rank": 329
-    },
-    {
-      "id": "lit-10-1021-acssuschemeng-8b06270",
-      "title": "Selective Photocatalytic Oxidation of Low Concentration Methane over Graphitic Carbon Nitride-Decorated Tungsten Bronze Cesium",
-      "authors": [
-        "Yuan Li",
-        "Jun Li",
-        "Gaoke Zhang",
-        "Kai Wang",
-        "Xiaoyong Wu"
-      ],
-      "authorCount": 5,
-      "journal": "ACS Sustainable Chemistry & Engineering",
-      "publisher": "American Chemical Society (ACS)",
-      "year": 2019,
-      "doi": "10.1021/acssuschemeng.8b06270",
-      "url": "https://doi.org/10.1021/acssuschemeng.8b06270",
-      "citations": 73,
-      "abstract": "",
-      "board": "dc",
-      "subs": [
-        "dc-1"
-      ],
-      "keywords": [],
-      "source": "Crossref REST API",
-      "retrievedAt": "2026-12-19",
-      "query": "cesium tungsten bronze CsxWO3 nanoparticle",
-      "order": 21,
-      "rank": 330
     },
     {
       "id": "lit-10-1016-j-solener-2019-10-084",
@@ -9645,10 +9622,10 @@
       ],
       "keywords": [],
       "source": "Crossref REST API",
-      "retrievedAt": "2026-12-19",
+      "retrievedAt": "2026-12-21",
       "query": "tungsten bronze nanoparticle solar control film",
       "order": 3,
-      "rank": 331
+      "rank": 330
     },
     {
       "id": "lit-10-1016-j-electacta-2018-11-179",
@@ -9675,10 +9652,10 @@
       ],
       "keywords": [],
       "source": "Crossref REST API",
-      "retrievedAt": "2026-12-19",
+      "retrievedAt": "2026-12-21",
       "query": "tungsten bronze electrochromic near infrared absorption",
       "order": 20,
-      "rank": 332
+      "rank": 331
     },
     {
       "id": "lit-10-1007-s42864-019-00022-9",
@@ -9704,10 +9681,10 @@
       ],
       "keywords": [],
       "source": "Crossref REST API",
-      "retrievedAt": "2026-12-19",
+      "retrievedAt": "2026-12-21",
       "query": "cesium tungsten bronze nanocomposite dispersion stability",
       "order": 10,
-      "rank": 333
+      "rank": 332
     },
     {
       "id": "lit-10-3390-polym11071203",
@@ -9734,10 +9711,10 @@
       ],
       "keywords": [],
       "source": "Crossref REST API",
-      "retrievedAt": "2026-12-19",
+      "retrievedAt": "2026-12-21",
       "query": "radiative cooling barium sulfate particle solar reflectance",
       "order": 4,
-      "rank": 334
+      "rank": 333
     },
     {
       "id": "lit-10-1021-acs-inorgchem-9b00642",
@@ -9763,10 +9740,10 @@
       ],
       "keywords": [],
       "source": "Crossref REST API",
-      "retrievedAt": "2026-12-19",
+      "retrievedAt": "2026-12-21",
       "query": "cesium tungsten bronze near-infrared shielding",
       "order": 21,
-      "rank": 335
+      "rank": 334
     },
     {
       "id": "lit-10-1016-j-applthermaleng-2018-10-089",
@@ -9788,10 +9765,10 @@
       ],
       "keywords": [],
       "source": "Crossref REST API",
-      "retrievedAt": "2026-12-19",
+      "retrievedAt": "2026-12-21",
       "query": "transparent thermal insulation glazing laminated glass",
       "order": 5,
-      "rank": 336
+      "rank": 335
     },
     {
       "id": "lit-10-1063-1-5085374",
@@ -9816,10 +9793,10 @@
       ],
       "keywords": [],
       "source": "Crossref REST API",
-      "retrievedAt": "2026-12-19",
+      "retrievedAt": "2026-12-21",
       "query": "cesium tungsten bronze CsxWO3 nanoparticle",
       "order": 7,
-      "rank": 337
+      "rank": 336
     },
     {
       "id": "lit-10-1016-j-solmat-2019-110001",
@@ -9844,10 +9821,10 @@
       ],
       "keywords": [],
       "source": "Crossref REST API",
-      "retrievedAt": "2026-12-19",
+      "retrievedAt": "2026-12-21",
       "query": "near-infrared shielding window film visible transmittance haze",
       "order": 16,
-      "rank": 338
+      "rank": 337
     },
     {
       "id": "lit-10-1016-j-polymertesting-2019-106144",
@@ -9872,10 +9849,10 @@
       ],
       "keywords": [],
       "source": "Crossref REST API",
-      "retrievedAt": "2026-12-19",
+      "retrievedAt": "2026-12-21",
       "query": "nanoparticle dispersion coating durability weathering",
       "order": 18,
-      "rank": 339
+      "rank": 338
     },
     {
       "id": "lit-10-1016-j-materresbull-2018-10-005",
@@ -9902,10 +9879,10 @@
       ],
       "keywords": [],
       "source": "Crossref REST API",
-      "retrievedAt": "2026-12-19",
+      "retrievedAt": "2026-12-21",
       "query": "CsxWO3 transparent thermal insulation coating",
       "order": 0,
-      "rank": 340
+      "rank": 339
     },
     {
       "id": "lit-10-1016-j-egypro-2019-01-262",
@@ -9930,10 +9907,10 @@
       ],
       "keywords": [],
       "source": "Crossref REST API",
-      "retrievedAt": "2026-12-19",
+      "retrievedAt": "2026-12-21",
       "query": "transparent heat insulation coating glass energy saving",
       "order": 2,
-      "rank": 341
+      "rank": 340
     },
     {
       "id": "lit-10-1016-j-infrared-2019-103019",
@@ -9959,10 +9936,10 @@
       ],
       "keywords": [],
       "source": "Crossref REST API",
-      "retrievedAt": "2026-12-19",
+      "retrievedAt": "2026-12-21",
       "query": "near-infrared shielding window film visible transmittance haze",
       "order": 2,
-      "rank": 342
+      "rank": 341
     },
     {
       "id": "lit-10-1080-01932691-2018-1484294",
@@ -9986,10 +9963,10 @@
       ],
       "keywords": [],
       "source": "Crossref REST API",
-      "retrievedAt": "2026-12-19",
+      "retrievedAt": "2026-12-21",
       "query": "nanoparticle dispersion coating durability weathering",
       "order": 4,
-      "rank": 343
+      "rank": 342
     },
     {
       "id": "lit-10-1016-j-mee-2019-03-004",
@@ -10015,10 +9992,10 @@
       ],
       "keywords": [],
       "source": "Crossref REST API",
-      "retrievedAt": "2026-12-19",
+      "retrievedAt": "2026-12-21",
       "query": "radiative cooling film roll-to-roll fabrication",
       "order": 5,
-      "rank": 344
+      "rank": 343
     },
     {
       "id": "lit-10-3390-polym11020245",
@@ -10042,10 +10019,10 @@
       ],
       "keywords": [],
       "source": "Crossref REST API",
-      "retrievedAt": "2026-12-19",
+      "retrievedAt": "2026-12-21",
       "query": "radiative cooling film roll-to-roll fabrication",
       "order": 11,
-      "rank": 345
+      "rank": 344
     },
     {
       "id": "lit-10-1080-01932691-2019-1627883",
@@ -10073,10 +10050,10 @@
       ],
       "keywords": [],
       "source": "Crossref REST API",
-      "retrievedAt": "2026-12-19",
+      "retrievedAt": "2026-12-21",
       "query": "nanoparticle dispersion coating durability weathering",
       "order": 3,
-      "rank": 346
+      "rank": 345
     },
     {
       "id": "lit-10-1016-j-egypro-2019-01-260",
@@ -10100,10 +10077,10 @@
       ],
       "keywords": [],
       "source": "Crossref REST API",
-      "retrievedAt": "2026-12-19",
+      "retrievedAt": "2026-12-21",
       "query": "CsxWO3 transparent thermal insulation coating",
       "order": 2,
-      "rank": 347
+      "rank": 346
     },
     {
       "id": "lit-10-15376-biores-14-2-4157-4170",
@@ -10127,10 +10104,10 @@
       ],
       "keywords": [],
       "source": "Crossref REST API",
-      "retrievedAt": "2026-12-19",
+      "retrievedAt": "2026-12-21",
       "query": "transparent thermal insulation glazing laminated glass",
       "order": 9,
-      "rank": 348
+      "rank": 347
     },
     {
       "id": "lit-10-1063-1-5124508",
@@ -10152,10 +10129,10 @@
       ],
       "keywords": [],
       "source": "Crossref REST API",
-      "retrievedAt": "2026-12-19",
+      "retrievedAt": "2026-12-21",
       "query": "cesium tungsten bronze near-infrared shielding",
       "order": 12,
-      "rank": 349
+      "rank": 348
     },
     {
       "id": "lit-10-31525-ct1-nct03876184",
@@ -10177,10 +10154,10 @@
       ],
       "keywords": [],
       "source": "Crossref REST API",
-      "retrievedAt": "2026-12-19",
+      "retrievedAt": "2026-12-21",
       "query": "nanoparticle dispersion coating durability weathering",
       "order": 15,
-      "rank": 350
+      "rank": 349
     },
     {
       "id": "lit-10-1016-j-solmat-2018-01-015",
@@ -10205,10 +10182,10 @@
       ],
       "keywords": [],
       "source": "Crossref REST API",
-      "retrievedAt": "2026-12-19",
+      "retrievedAt": "2026-12-21",
       "query": "radiative cooling cooling power measurement standard",
       "order": 20,
-      "rank": 351
+      "rank": 350
     },
     {
       "id": "lit-10-1021-acsphotonics-7b01492",
@@ -10236,10 +10213,10 @@
       ],
       "keywords": [],
       "source": "Crossref REST API",
-      "retrievedAt": "2026-12-19",
+      "retrievedAt": "2026-12-21",
       "query": "silica microsphere radiative cooling paint",
       "order": 1,
-      "rank": 352
+      "rank": 351
     },
     {
       "id": "lit-10-1021-acsami-8b15574",
@@ -10264,10 +10241,10 @@
       ],
       "keywords": [],
       "source": "Crossref REST API",
-      "retrievedAt": "2026-12-19",
+      "retrievedAt": "2026-12-21",
       "query": "near-infrared shielding window film visible transmittance haze",
       "order": 0,
-      "rank": 353
+      "rank": 352
     },
     {
       "id": "lit-10-1002-adem-201701190",
@@ -10292,10 +10269,10 @@
       ],
       "keywords": [],
       "source": "Crossref REST API",
-      "retrievedAt": "2026-12-19",
+      "retrievedAt": "2026-12-21",
       "query": "radiative cooling film roll-to-roll fabrication",
       "order": 17,
-      "rank": 354
+      "rank": 353
     },
     {
       "id": "lit-10-1016-j-solener-2018-04-031",
@@ -10319,10 +10296,10 @@
       ],
       "keywords": [],
       "source": "Crossref REST API",
-      "retrievedAt": "2026-12-19",
+      "retrievedAt": "2026-12-21",
       "query": "radiative cooling barium sulfate particle solar reflectance",
       "order": 2,
-      "rank": 355
+      "rank": 354
     },
     {
       "id": "lit-10-3390-en12010089",
@@ -10348,10 +10325,10 @@
       ],
       "keywords": [],
       "source": "Crossref REST API",
-      "retrievedAt": "2026-12-19",
+      "retrievedAt": "2026-12-21",
       "query": "radiative cooling cooling power measurement standard",
       "order": 14,
-      "rank": 356
+      "rank": 355
     },
     {
       "id": "lit-10-1016-j-apenergy-2018-05-094",
@@ -10376,10 +10353,10 @@
       ],
       "keywords": [],
       "source": "Crossref REST API",
-      "retrievedAt": "2026-12-19",
+      "retrievedAt": "2026-12-21",
       "query": "transparent heat insulation coating glass energy saving",
       "order": 6,
-      "rank": 357
+      "rank": 356
     },
     {
       "id": "lit-10-1016-j-compstruct-2018-02-088",
@@ -10403,9 +10380,40 @@
       ],
       "keywords": [],
       "source": "Crossref REST API",
-      "retrievedAt": "2026-12-19",
+      "retrievedAt": "2026-12-21",
       "query": "radiative cooling ceramic hollow microsphere composite",
       "order": 15,
+      "rank": 357
+    },
+    {
+      "id": "lit-10-1021-acsami-8b17061",
+      "title": "Chromium Cross-Linking Based Immobilization of Silver Nanoparticle Coating on Leather Surface with Broad-Spectrum Antimicrobial Activity and Durability",
+      "authors": [
+        "Qiongfen Xia",
+        "Li Yang",
+        "Kun Hu",
+        "Kaijun Li",
+        "Jun Xiang",
+        "Gongyan Liu"
+      ],
+      "authorCount": 7,
+      "journal": "ACS Applied Materials & Interfaces",
+      "publisher": "American Chemical Society (ACS)",
+      "year": 2018,
+      "doi": "10.1021/acsami.8b17061",
+      "url": "https://doi.org/10.1021/acsami.8b17061",
+      "citations": 55,
+      "abstract": "",
+      "board": "dc",
+      "subs": [
+        "dc-1",
+        "dc-3"
+      ],
+      "keywords": [],
+      "source": "Crossref REST API",
+      "retrievedAt": "2026-12-21",
+      "query": "nanoparticle dispersion coating durability weathering",
+      "order": 21,
       "rank": 358
     },
     {
@@ -10434,7 +10442,7 @@
       ],
       "keywords": [],
       "source": "Crossref REST API",
-      "retrievedAt": "2026-12-19",
+      "retrievedAt": "2026-12-21",
       "query": "cesium tungsten bronze CsxWO3 nanoparticle",
       "order": 19,
       "rank": 359
@@ -10462,7 +10470,7 @@
       ],
       "keywords": [],
       "source": "Crossref REST API",
-      "retrievedAt": "2026-12-19",
+      "retrievedAt": "2026-12-21",
       "query": "radiative cooling film roll-to-roll fabrication",
       "order": 12,
       "rank": 360
@@ -10488,7 +10496,7 @@
       ],
       "keywords": [],
       "source": "Crossref REST API",
-      "retrievedAt": "2026-12-19",
+      "retrievedAt": "2026-12-21",
       "query": "tungsten bronze nanoparticle solar control film",
       "order": 0,
       "rank": 361
@@ -10515,7 +10523,7 @@
       ],
       "keywords": [],
       "source": "Crossref REST API",
-      "retrievedAt": "2026-12-19",
+      "retrievedAt": "2026-12-21",
       "query": "cesium tungsten bronze CsxWO3 nanoparticle",
       "order": 3,
       "rank": 362
@@ -10545,7 +10553,7 @@
       ],
       "keywords": [],
       "source": "Crossref REST API",
-      "retrievedAt": "2026-12-19",
+      "retrievedAt": "2026-12-21",
       "query": "radiative cooling film roll-to-roll fabrication",
       "order": 14,
       "rank": 363
@@ -10574,7 +10582,7 @@
       ],
       "keywords": [],
       "source": "Crossref REST API",
-      "retrievedAt": "2026-12-19",
+      "retrievedAt": "2026-12-21",
       "query": "radiative cooling film roll-to-roll fabrication",
       "order": 20,
       "rank": 364
@@ -10600,7 +10608,7 @@
       ],
       "keywords": [],
       "source": "Crossref REST API",
-      "retrievedAt": "2026-12-19",
+      "retrievedAt": "2026-12-21",
       "query": "CsxWO3 transparent thermal insulation coating",
       "order": 19,
       "rank": 365
@@ -10629,7 +10637,7 @@
       ],
       "keywords": [],
       "source": "Crossref REST API",
-      "retrievedAt": "2026-12-19",
+      "retrievedAt": "2026-12-21",
       "query": "colored radiative cooling coating optical design",
       "order": 13,
       "rank": 366
@@ -10657,7 +10665,7 @@
       ],
       "keywords": [],
       "source": "Crossref REST API",
-      "retrievedAt": "2026-12-19",
+      "retrievedAt": "2026-12-21",
       "query": "transparent heat insulation coating glass energy saving",
       "order": 1,
       "rank": 367
@@ -10684,7 +10692,7 @@
       ],
       "keywords": [],
       "source": "Crossref REST API",
-      "retrievedAt": "2026-12-19",
+      "retrievedAt": "2026-12-21",
       "query": "transparent thermal insulation glazing laminated glass",
       "order": 3,
       "rank": 368
@@ -10715,7 +10723,7 @@
       ],
       "keywords": [],
       "source": "Crossref REST API",
-      "retrievedAt": "2026-12-19",
+      "retrievedAt": "2026-12-21",
       "query": "nanoparticle dispersion coating durability weathering",
       "order": 10,
       "rank": 369
@@ -10743,7 +10751,7 @@
       ],
       "keywords": [],
       "source": "Crossref REST API",
-      "retrievedAt": "2026-12-19",
+      "retrievedAt": "2026-12-21",
       "query": "CsxWO3 transparent thermal insulation coating",
       "order": 11,
       "rank": 370
@@ -10771,7 +10779,7 @@
       ],
       "keywords": [],
       "source": "Crossref REST API",
-      "retrievedAt": "2026-12-19",
+      "retrievedAt": "2026-12-21",
       "query": "CsxWO3 transparent thermal insulation coating",
       "order": 12,
       "rank": 371
@@ -10798,7 +10806,7 @@
       ],
       "keywords": [],
       "source": "Crossref REST API",
-      "retrievedAt": "2026-12-19",
+      "retrievedAt": "2026-12-21",
       "query": "transparent thermal insulation glazing laminated glass",
       "order": 7,
       "rank": 372
@@ -10822,7 +10830,7 @@
       ],
       "keywords": [],
       "source": "Crossref REST API",
-      "retrievedAt": "2026-12-19",
+      "retrievedAt": "2026-12-21",
       "query": "nanoparticle dispersion coating durability weathering",
       "order": 13,
       "rank": 373
@@ -10850,7 +10858,7 @@
       ],
       "keywords": [],
       "source": "Crossref REST API",
-      "retrievedAt": "2026-12-19",
+      "retrievedAt": "2026-12-21",
       "query": "colored radiative cooling coating optical design",
       "order": 16,
       "rank": 374
@@ -10881,7 +10889,7 @@
       ],
       "keywords": [],
       "source": "Crossref REST API",
-      "retrievedAt": "2026-12-19",
+      "retrievedAt": "2026-12-21",
       "query": "near-infrared shielding window film visible transmittance haze",
       "order": 8,
       "rank": 375
@@ -10910,7 +10918,7 @@
       ],
       "keywords": [],
       "source": "Crossref REST API",
-      "retrievedAt": "2026-12-19",
+      "retrievedAt": "2026-12-21",
       "query": "transparent thermal insulation glazing laminated glass",
       "order": 12,
       "rank": 376
@@ -10937,7 +10945,7 @@
       ],
       "keywords": [],
       "source": "Crossref REST API",
-      "retrievedAt": "2026-12-19",
+      "retrievedAt": "2026-12-21",
       "query": "transparent thermal insulation glazing laminated glass",
       "order": 14,
       "rank": 377
@@ -10966,7 +10974,7 @@
       ],
       "keywords": [],
       "source": "Crossref REST API",
-      "retrievedAt": "2026-12-19",
+      "retrievedAt": "2026-12-21",
       "query": "cesium tungsten bronze nanocomposite dispersion stability",
       "order": 21,
       "rank": 378
@@ -10995,7 +11003,7 @@
       ],
       "keywords": [],
       "source": "Crossref REST API",
-      "retrievedAt": "2026-12-19",
+      "retrievedAt": "2026-12-21",
       "query": "transparent thermal insulation glazing laminated glass",
       "order": 21,
       "rank": 379
@@ -11025,7 +11033,7 @@
       ],
       "keywords": [],
       "source": "Crossref REST API",
-      "retrievedAt": "2026-12-19",
+      "retrievedAt": "2026-12-21",
       "query": "radiative cooling ceramic hollow microsphere composite",
       "order": 10,
       "rank": 380
@@ -11052,7 +11060,7 @@
       ],
       "keywords": [],
       "source": "Crossref REST API",
-      "retrievedAt": "2026-12-19",
+      "retrievedAt": "2026-12-21",
       "query": "radiative cooling film roll-to-roll fabrication",
       "order": 9,
       "rank": 381
@@ -11084,7 +11092,7 @@
       ],
       "keywords": [],
       "source": "Crossref REST API",
-      "retrievedAt": "2026-12-19",
+      "retrievedAt": "2026-12-21",
       "query": "nanoparticle dispersion coating durability weathering",
       "order": 14,
       "rank": 382
@@ -11113,7 +11121,7 @@
       ],
       "keywords": [],
       "source": "Crossref REST API",
-      "retrievedAt": "2026-12-19",
+      "retrievedAt": "2026-12-21",
       "query": "tungsten bronze electrochromic near infrared absorption",
       "order": 0,
       "rank": 383
@@ -11144,7 +11152,7 @@
       ],
       "keywords": [],
       "source": "Crossref REST API",
-      "retrievedAt": "2026-12-19",
+      "retrievedAt": "2026-12-21",
       "query": "tungsten bronze nanoparticle solar control film",
       "order": 12,
       "rank": 384
@@ -11171,7 +11179,7 @@
       ],
       "keywords": [],
       "source": "Crossref REST API",
-      "retrievedAt": "2026-12-19",
+      "retrievedAt": "2026-12-21",
       "query": "transparent heat insulation coating glass energy saving",
       "order": 0,
       "rank": 385
@@ -11199,7 +11207,7 @@
       ],
       "keywords": [],
       "source": "Crossref REST API",
-      "retrievedAt": "2026-12-19",
+      "retrievedAt": "2026-12-21",
       "query": "nanoparticle dispersion coating durability weathering",
       "order": 6,
       "rank": 386
@@ -11227,7 +11235,7 @@
       ],
       "keywords": [],
       "source": "Crossref REST API",
-      "retrievedAt": "2026-12-19",
+      "retrievedAt": "2026-12-21",
       "query": "transparent thermal insulation glazing laminated glass",
       "order": 2,
       "rank": 387
@@ -11254,7 +11262,7 @@
       ],
       "keywords": [],
       "source": "Crossref REST API",
-      "retrievedAt": "2026-12-19",
+      "retrievedAt": "2026-12-21",
       "query": "radiative cooling film roll-to-roll fabrication",
       "order": 19,
       "rank": 388
@@ -11286,7 +11294,7 @@
       ],
       "keywords": [],
       "source": "Crossref REST API",
-      "retrievedAt": "2026-12-19",
+      "retrievedAt": "2026-12-21",
       "query": "tungsten bronze nanoparticle solar control film",
       "order": 8,
       "rank": 389
@@ -11312,7 +11320,7 @@
       ],
       "keywords": [],
       "source": "Crossref REST API",
-      "retrievedAt": "2026-12-19",
+      "retrievedAt": "2026-12-21",
       "query": "transparent thermal insulation glazing laminated glass",
       "order": 4,
       "rank": 390
@@ -11340,7 +11348,7 @@
       ],
       "keywords": [],
       "source": "Crossref REST API",
-      "retrievedAt": "2026-12-19",
+      "retrievedAt": "2026-12-21",
       "query": "nanoparticle dispersion coating durability weathering",
       "order": 8,
       "rank": 391
@@ -11367,7 +11375,7 @@
       ],
       "keywords": [],
       "source": "Crossref REST API",
-      "retrievedAt": "2026-12-19",
+      "retrievedAt": "2026-12-21",
       "query": "radiative cooling ceramic hollow microsphere composite",
       "order": 18,
       "rank": 392
@@ -11395,9 +11403,9 @@
       ],
       "keywords": [],
       "source": "Crossref REST API",
-      "retrievedAt": "2026-12-19",
+      "retrievedAt": "2026-12-21",
       "query": "transparent heat insulation coating glass energy saving",
-      "order": 18,
+      "order": 17,
       "rank": 393
     },
     {
@@ -11422,7 +11430,7 @@
       ],
       "keywords": [],
       "source": "Crossref REST API",
-      "retrievedAt": "2026-12-19",
+      "retrievedAt": "2026-12-21",
       "query": "transparent heat insulation coating glass energy saving",
       "order": 3,
       "rank": 394
@@ -11450,7 +11458,7 @@
       ],
       "keywords": [],
       "source": "Crossref REST API",
-      "retrievedAt": "2026-12-19",
+      "retrievedAt": "2026-12-21",
       "query": "tungsten bronze nanoparticle solar control film",
       "order": 18,
       "rank": 395
@@ -11476,7 +11484,7 @@
       ],
       "keywords": [],
       "source": "Crossref REST API",
-      "retrievedAt": "2026-12-19",
+      "retrievedAt": "2026-12-21",
       "query": "transparent heat insulation coating glass energy saving",
       "order": 15,
       "rank": 396
@@ -11506,7 +11514,7 @@
       ],
       "keywords": [],
       "source": "Crossref REST API",
-      "retrievedAt": "2026-12-19",
+      "retrievedAt": "2026-12-21",
       "query": "cesium tungsten bronze near-infrared shielding",
       "order": 18,
       "rank": 397
@@ -11534,7 +11542,7 @@
       ],
       "keywords": [],
       "source": "Crossref REST API",
-      "retrievedAt": "2026-12-19",
+      "retrievedAt": "2026-12-21",
       "query": "near-infrared shielding window film visible transmittance haze",
       "order": 11,
       "rank": 398
@@ -11560,7 +11568,7 @@
       ],
       "keywords": [],
       "source": "Crossref REST API",
-      "retrievedAt": "2026-12-19",
+      "retrievedAt": "2026-12-21",
       "query": "nanoparticle dispersion coating durability weathering",
       "order": 12,
       "rank": 399
@@ -11586,7 +11594,7 @@
       ],
       "keywords": [],
       "source": "Crossref REST API",
-      "retrievedAt": "2026-12-19",
+      "retrievedAt": "2026-12-21",
       "query": "nanoparticle dispersion coating durability weathering",
       "order": 20,
       "rank": 400
@@ -11611,7 +11619,7 @@
       ],
       "keywords": [],
       "source": "Crossref REST API",
-      "retrievedAt": "2026-12-19",
+      "retrievedAt": "2026-12-21",
       "query": "CsxWO3 transparent thermal insulation coating",
       "order": 18,
       "rank": 401
@@ -11640,7 +11648,7 @@
       ],
       "keywords": [],
       "source": "Crossref REST API",
-      "retrievedAt": "2026-12-19",
+      "retrievedAt": "2026-12-21",
       "query": "near-infrared shielding window film visible transmittance haze",
       "order": 10,
       "rank": 402
@@ -11670,7 +11678,7 @@
       ],
       "keywords": [],
       "source": "Crossref REST API",
-      "retrievedAt": "2026-12-19",
+      "retrievedAt": "2026-12-21",
       "query": "radiative cooling film roll-to-roll fabrication",
       "order": 18,
       "rank": 403
@@ -11696,7 +11704,7 @@
       ],
       "keywords": [],
       "source": "Crossref REST API",
-      "retrievedAt": "2026-12-19",
+      "retrievedAt": "2026-12-21",
       "query": "radiative cooling ceramic hollow microsphere composite",
       "order": 8,
       "rank": 404
@@ -11722,7 +11730,7 @@
       ],
       "keywords": [],
       "source": "Crossref REST API",
-      "retrievedAt": "2026-12-19",
+      "retrievedAt": "2026-12-21",
       "query": "tungsten bronze nanoparticle solar control film",
       "order": 7,
       "rank": 405
@@ -11747,7 +11755,7 @@
       ],
       "keywords": [],
       "source": "Crossref REST API",
-      "retrievedAt": "2026-12-19",
+      "retrievedAt": "2026-12-21",
       "query": "nanoparticle dispersion coating durability weathering",
       "order": 0,
       "rank": 406
@@ -11774,9 +11782,9 @@
       ],
       "keywords": [],
       "source": "Crossref REST API",
-      "retrievedAt": "2026-12-19",
+      "retrievedAt": "2026-12-21",
       "query": "transparent heat insulation coating glass energy saving",
-      "order": 17,
+      "order": 18,
       "rank": 407
     },
     {
@@ -11802,7 +11810,7 @@
       ],
       "keywords": [],
       "source": "Crossref REST API",
-      "retrievedAt": "2026-12-19",
+      "retrievedAt": "2026-12-21",
       "query": "nanoparticle dispersion coating durability weathering",
       "order": 1,
       "rank": 408
@@ -11831,7 +11839,7 @@
       ],
       "keywords": [],
       "source": "Crossref REST API",
-      "retrievedAt": "2026-12-19",
+      "retrievedAt": "2026-12-21",
       "query": "radiative cooling film roll-to-roll fabrication",
       "order": 16,
       "rank": 409
@@ -11858,7 +11866,7 @@
       ],
       "keywords": [],
       "source": "Crossref REST API",
-      "retrievedAt": "2026-12-19",
+      "retrievedAt": "2026-12-21",
       "query": "radiative cooling film roll-to-roll fabrication",
       "order": 6,
       "rank": 410
@@ -11888,9 +11896,9 @@
       ],
       "keywords": [],
       "source": "Crossref REST API",
-      "retrievedAt": "2026-12-19",
+      "retrievedAt": "2026-12-21",
       "query": "CsxWO3 transparent thermal insulation coating",
-      "order": 14,
+      "order": 15,
       "rank": 411
     },
     {
@@ -11916,7 +11924,7 @@
       ],
       "keywords": [],
       "source": "Crossref REST API",
-      "retrievedAt": "2026-12-19",
+      "retrievedAt": "2026-12-21",
       "query": "tungsten bronze nanoparticle solar control film",
       "order": 13,
       "rank": 412
@@ -11948,7 +11956,7 @@
       ],
       "keywords": [],
       "source": "Crossref REST API",
-      "retrievedAt": "2026-12-19",
+      "retrievedAt": "2026-12-21",
       "query": "tungsten bronze nanoparticle solar control film",
       "order": 1,
       "rank": 413
@@ -11978,7 +11986,7 @@
       ],
       "keywords": [],
       "source": "Crossref REST API",
-      "retrievedAt": "2026-12-19",
+      "retrievedAt": "2026-12-21",
       "query": "transparent heat insulation coating glass energy saving",
       "order": 20,
       "rank": 414
@@ -12008,7 +12016,7 @@
       ],
       "keywords": [],
       "source": "Crossref REST API",
-      "retrievedAt": "2026-12-19",
+      "retrievedAt": "2026-12-21",
       "query": "tungsten bronze electrochromic near infrared absorption",
       "order": 11,
       "rank": 415
@@ -12039,7 +12047,7 @@
       ],
       "keywords": [],
       "source": "Crossref REST API",
-      "retrievedAt": "2026-12-19",
+      "retrievedAt": "2026-12-21",
       "query": "tungsten bronze nanoparticle solar control film",
       "order": 20,
       "rank": 416
